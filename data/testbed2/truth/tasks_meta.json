@@ -1,0 +1,1326 @@
+{
+ "pairs": [
+  {
+   "id": "LIS_vs_HCTZ",
+   "t": "lisinopril",
+   "c": "hydrochlorothiazide",
+   "indication": "59621000",
+   "washout": 365,
+   "n_t": 5563,
+   "n_c": 3557,
+   "n_eligible_outcomes": 195,
+   "outcomes": [
+    {
+     "code": "162573006",
+     "name": "Suspected lung cancer (situation)",
+     "true_rr": 1.0,
+     "gamma": 0.0464,
+     "beta": 0.2404,
+     "real_events_tar": 2,
+     "sim_null": 232,
+     "sim_effect": 0,
+     "modules": [
+      "lung_cancer",
+      "veteran_lung_cancer"
+     ]
+    },
+    {
+     "code": "108631000119101",
+     "name": "History of autologous bone marrow transplant (situation)",
+     "true_rr": 1.0,
+     "gamma": 0.0102,
+     "beta": 0.3134,
+     "real_events_tar": 2,
+     "sim_null": 180,
+     "sim_effect": 0,
+     "modules": [
+      "bone_marrow_transplant"
+     ]
+    },
+    {
+     "code": "1290882004",
+     "name": "History of seizure (situation)",
+     "true_rr": 1.0,
+     "gamma": 0.2913,
+     "beta": 0.2608,
+     "real_events_tar": 3,
+     "sim_null": 149,
+     "sim_effect": 0,
+     "modules": [
+      "epilepsy"
+     ]
+    },
+    {
+     "code": "7200002",
+     "name": "Alcoholism (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.2199,
+     "beta": 0.2743,
+     "real_events_tar": 1,
+     "sim_null": 115,
+     "sim_effect": 0,
+     "modules": [
+      "veteran_substance_abuse_treatment"
+     ]
+    },
+    {
+     "code": "94260004",
+     "name": "Metastatic malignant neoplasm to colon (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.3257,
+     "beta": 0.2986,
+     "real_events_tar": 1,
+     "sim_null": 213,
+     "sim_effect": 0,
+     "modules": [
+      "colorectal_cancer"
+     ]
+    },
+    {
+     "code": "67787004",
+     "name": "Tongue tie (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.2842,
+     "beta": 0.32,
+     "real_events_tar": 5,
+     "sim_null": 246,
+     "sim_effect": 0,
+     "modules": [
+      "dentures"
+     ]
+    },
+    {
+     "code": "83664006",
+     "name": "Idiopathic atrophic hypothyroidism (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.172,
+     "beta": 0.1426,
+     "real_events_tar": 4,
+     "sim_null": 148,
+     "sim_effect": 0,
+     "modules": [
+      "hypothyroidism"
+     ]
+    },
+    {
+     "code": "183996000",
+     "name": "Sterilization requested (situation)",
+     "true_rr": 1.0,
+     "gamma": 0.0158,
+     "beta": 0.2348,
+     "real_events_tar": 24,
+     "sim_null": 138,
+     "sim_effect": 0,
+     "modules": [
+      "contraceptives",
+      "contraceptives/female_sterilization",
+      "contraceptives/male_sterilization"
+     ]
+    },
+    {
+     "code": "386661006",
+     "name": "Fever (finding)",
+     "true_rr": 1.0,
+     "gamma": 0.2887,
+     "beta": 0.3766,
+     "real_events_tar": 32,
+     "sim_null": 98,
+     "sim_effect": 0,
+     "modules": [
+      "covid19",
+      "covid19/infection",
+      "covid19/symptoms"
+     ]
+    },
+    {
+     "code": "384709000",
+     "name": "Sprain (morphologic abnormality)",
+     "true_rr": 1.0,
+     "gamma": 0.1385,
+     "beta": 0.1826,
+     "real_events_tar": 86,
+     "sim_null": 153,
+     "sim_effect": 0,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "16114001",
+     "name": "Fracture of ankle (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.2542,
+     "beta": 0.1516,
+     "real_events_tar": 10,
+     "sim_null": 185,
+     "sim_effect": 0,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "86175003",
+     "name": "Injury of heart (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.2093,
+     "beta": 0.2948,
+     "real_events_tar": 1,
+     "sim_null": 205,
+     "sim_effect": 0,
+     "modules": [
+      "covid19",
+      "covid19/admission",
+      "covid19/infection",
+      "covid19/outcomes"
+     ]
+    },
+    {
+     "code": "284551006",
+     "name": "Laceration of foot (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.1876,
+     "beta": 0.1075,
+     "real_events_tar": 24,
+     "sim_null": 91,
+     "sim_effect": 0,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "192127007",
+     "name": "Child attention deficit disorder (disorder)",
+     "true_rr": 1.0,
+     "gamma": -0.0301,
+     "beta": 0.2662,
+     "real_events_tar": 0,
+     "sim_null": 199,
+     "sim_effect": 0,
+     "modules": [
+      "attention_deficit_disorder"
+     ]
+    },
+    {
+     "code": "427419006",
+     "name": "Transformed migraine (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.2281,
+     "beta": 0.4317,
+     "real_events_tar": 1,
+     "sim_null": 83,
+     "sim_effect": 0,
+     "modules": [
+      "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+     ]
+    },
+    {
+     "code": "414564002",
+     "name": "Kyphosis deformity of spine (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.0651,
+     "beta": 0.1256,
+     "real_events_tar": 0,
+     "sim_null": 260,
+     "sim_effect": 0,
+     "modules": [
+      "spina_bifida"
+     ]
+    },
+    {
+     "code": "241929008",
+     "name": "Acute allergic reaction (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.1518,
+     "beta": 0.2786,
+     "real_events_tar": 0,
+     "sim_null": 271,
+     "sim_effect": 0,
+     "modules": [
+      "allergies/severe_allergic_reaction",
+      "food_allergies"
+     ]
+    },
+    {
+     "code": "65275009",
+     "name": "Acute cholecystitis (disorder)",
+     "true_rr": 1.0,
+     "gamma": -0.0012,
+     "beta": 0.2369,
+     "real_events_tar": 3,
+     "sim_null": 253,
+     "sim_effect": 0,
+     "modules": [
+      "gallstones"
+     ]
+    },
+    {
+     "code": "95417003",
+     "name": "Primary fibromyalgia syndrome (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.0394,
+     "beta": 0.046,
+     "real_events_tar": 1,
+     "sim_null": 157,
+     "sim_effect": 0,
+     "modules": [
+      "fibromyalgia"
+     ]
+    },
+    {
+     "code": "443165006",
+     "name": "Osteoporotic fracture of bone (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.1782,
+     "beta": 0.2267,
+     "real_events_tar": 12,
+     "sim_null": 225,
+     "sim_effect": 0,
+     "modules": [
+      "injuries",
+      "injuries/broken_jaw"
+     ]
+    },
+    {
+     "code": "609496007",
+     "name": "Complication occurring during pregnancy (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.3348,
+     "beta": 0.2789,
+     "real_events_tar": 0,
+     "sim_null": 92,
+     "sim_effect": 0,
+     "modules": [
+      "pregnancy"
+     ]
+    },
+    {
+     "code": "403192003",
+     "name": "Full thickness burn (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.2668,
+     "beta": 0.2572,
+     "real_events_tar": 1,
+     "sim_null": 203,
+     "sim_effect": 0,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "444470001",
+     "name": "Injury of anterior cruciate ligament (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.1877,
+     "beta": 0.0084,
+     "real_events_tar": 4,
+     "sim_null": 197,
+     "sim_effect": 0,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "239720000",
+     "name": "Tear of meniscus of knee (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.1649,
+     "beta": 0.2158,
+     "real_events_tar": 5,
+     "sim_null": 144,
+     "sim_effect": 0,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "69896004",
+     "name": "Rheumatoid arthritis (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.0956,
+     "beta": 0.2063,
+     "real_events_tar": 2,
+     "sim_null": 104,
+     "sim_effect": 0,
+     "modules": [
+      "rheumatoid_arthritis"
+     ]
+    },
+    {
+     "code": "5758002",
+     "name": "Bacteremia (finding)",
+     "true_rr": 1.5,
+     "gamma": 0.1762,
+     "beta": 0.1503,
+     "real_events_tar": 0,
+     "sim_null": 141,
+     "sim_effect": 41,
+     "modules": [
+      "acute_myeloid_leukemia"
+     ]
+    },
+    {
+     "code": "876882001",
+     "name": "Died in hospice (finding)",
+     "true_rr": 1.5,
+     "gamma": 0.0832,
+     "beta": 0.0509,
+     "real_events_tar": 0,
+     "sim_null": 254,
+     "sim_effect": 86,
+     "modules": [
+      "hospice_treatment"
+     ]
+    },
+    {
+     "code": "444448004",
+     "name": "Injury of medial collateral ligament of knee (disorder)",
+     "true_rr": 1.5,
+     "gamma": 0.2376,
+     "beta": 0.1011,
+     "real_events_tar": 3,
+     "sim_null": 259,
+     "sim_effect": 83,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "61977001",
+     "name": "Chronic type B viral hepatitis (disorder)",
+     "true_rr": 1.5,
+     "gamma": 0.1348,
+     "beta": 0.3291,
+     "real_events_tar": 0,
+     "sim_null": 109,
+     "sim_effect": 24,
+     "modules": [
+      "hiv/hiv_baseline",
+      "hiv_care"
+     ]
+    },
+    {
+     "code": "39848009",
+     "name": "Whiplash injury to neck (disorder)",
+     "true_rr": 1.5,
+     "gamma": 0.1096,
+     "beta": 0.2238,
+     "real_events_tar": 43,
+     "sim_null": 190,
+     "sim_effect": 83,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "75498004",
+     "name": "Acute bacterial sinusitis (disorder)",
+     "true_rr": 1.5,
+     "gamma": 0.2396,
+     "beta": 0.1944,
+     "real_events_tar": 51,
+     "sim_null": 87,
+     "sim_effect": 53,
+     "modules": [
+      "sinusitis"
+     ]
+    },
+    {
+     "code": "152621000119105",
+     "name": "History of allotransplantation of bone marrow (situation)",
+     "true_rr": 1.5,
+     "gamma": 0.2033,
+     "beta": 0.3044,
+     "real_events_tar": 0,
+     "sim_null": 140,
+     "sim_effect": 53,
+     "modules": [
+      "bone_marrow_transplant"
+     ]
+    },
+    {
+     "code": "254837009",
+     "name": "Malignant neoplasm of breast (disorder)",
+     "true_rr": 1.5,
+     "gamma": 0.1869,
+     "beta": 0.2548,
+     "real_events_tar": 6,
+     "sim_null": 108,
+     "sim_effect": 37,
+     "modules": [
+      "breast_cancer"
+     ]
+    },
+    {
+     "code": "132281000119108",
+     "name": "Acute deep venous thrombosis (disorder)",
+     "true_rr": 2.0,
+     "gamma": 0.3875,
+     "beta": 0.1673,
+     "real_events_tar": 3,
+     "sim_null": 206,
+     "sim_effect": 132,
+     "modules": [
+      "covid19",
+      "covid19/admission",
+      "covid19/diagnose_blood_clot",
+      "covid19/infection"
+     ]
+    },
+    {
+     "code": "278598003",
+     "name": "Leaking dental filling (finding)",
+     "true_rr": 2.0,
+     "gamma": 0.0696,
+     "beta": 0.1879,
+     "real_events_tar": 119,
+     "sim_null": 179,
+     "sim_effect": 208,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "239872002",
+     "name": "Osteoarthritis of hip (disorder)",
+     "true_rr": 2.0,
+     "gamma": 0.2078,
+     "beta": 0.2258,
+     "real_events_tar": 12,
+     "sim_null": 113,
+     "sim_effect": 61,
+     "modules": [
+      "osteoarthritis"
+     ]
+    },
+    {
+     "code": "47318007",
+     "name": "Drug-induced neutropenia (disorder)",
+     "true_rr": 2.0,
+     "gamma": 0.3425,
+     "beta": 0.3691,
+     "real_events_tar": 0,
+     "sim_null": 218,
+     "sim_effect": 160,
+     "modules": [
+      "acute_myeloid_leukemia"
+     ]
+    },
+    {
+     "code": "287185009",
+     "name": "Attempted suicide by cutting or stabbing",
+     "true_rr": 2.0,
+     "gamma": 0.0804,
+     "beta": 0.2432,
+     "real_events_tar": 0,
+     "sim_null": 88,
+     "sim_effect": 68,
+     "modules": [
+      "self_harm",
+      "veteran_self_harm"
+     ]
+    },
+    {
+     "code": "363406005",
+     "name": "Malignant neoplasm of colon (disorder)",
+     "true_rr": 2.0,
+     "gamma": 0.1354,
+     "beta": 0.1398,
+     "real_events_tar": 4,
+     "sim_null": 114,
+     "sim_effect": 72,
+     "modules": [
+      "colorectal_cancer"
+     ]
+    },
+    {
+     "code": "76916001",
+     "name": "Spina bifida occulta (disorder)",
+     "true_rr": 2.0,
+     "gamma": 0.1084,
+     "beta": 0.3444,
+     "real_events_tar": 0,
+     "sim_null": 140,
+     "sim_effect": 120,
+     "modules": [
+      "spina_bifida"
+     ]
+    },
+    {
+     "code": "94503003",
+     "name": "Metastatic malignant neoplasm to prostate (disorder)",
+     "true_rr": 2.0,
+     "gamma": 0.1813,
+     "beta": 0.0024,
+     "real_events_tar": 0,
+     "sim_null": 229,
+     "sim_effect": 140,
+     "modules": [
+      "veteran_prostate_cancer"
+     ]
+    },
+    {
+     "code": "45816000",
+     "name": "Pyelonephritis (disorder)",
+     "true_rr": 4.0,
+     "gamma": 0.2794,
+     "beta": 0.2419,
+     "real_events_tar": 3,
+     "sim_null": 154,
+     "sim_effect": 359,
+     "modules": [
+      "urinary_tract_infections"
+     ]
+    },
+    {
+     "code": "283385000",
+     "name": "Laceration of thigh (disorder)",
+     "true_rr": 4.0,
+     "gamma": 0.0935,
+     "beta": 0.3628,
+     "real_events_tar": 21,
+     "sim_null": 195,
+     "sim_effect": 437,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "203082005",
+     "name": "Fibromyalgia (disorder)",
+     "true_rr": 4.0,
+     "gamma": -0.0209,
+     "beta": 0.1927,
+     "real_events_tar": 6,
+     "sim_null": 225,
+     "sim_effect": 432,
+     "modules": [
+      "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+     ]
+    },
+    {
+     "code": "197927001",
+     "name": "Recurrent urinary tract infection (disorder)",
+     "true_rr": 4.0,
+     "gamma": 0.0418,
+     "beta": 0.0663,
+     "real_events_tar": 3,
+     "sim_null": 116,
+     "sim_effect": 277,
+     "modules": [
+      "urinary_tract_infections"
+     ]
+    },
+    {
+     "code": "283545005",
+     "name": "Gunshot wound (disorder)",
+     "true_rr": 4.0,
+     "gamma": 0.1889,
+     "beta": 0.4061,
+     "real_events_tar": 2,
+     "sim_null": 219,
+     "sim_effect": 462,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "6471006",
+     "name": "Suicidal thoughts (finding)",
+     "true_rr": 4.0,
+     "gamma": 0.0442,
+     "beta": 0.3106,
+     "real_events_tar": 0,
+     "sim_null": 117,
+     "sim_effect": 220,
+     "modules": [
+      "veteran_self_harm"
+     ]
+    },
+    {
+     "code": "62479008",
+     "name": "Acquired immune deficiency syndrome (disorder)",
+     "true_rr": 4.0,
+     "gamma": 0.1587,
+     "beta": 0.2717,
+     "real_events_tar": 0,
+     "sim_null": 161,
+     "sim_effect": 419,
+     "modules": [
+      "hiv_diagnosis"
+     ]
+    },
+    {
+     "code": "427898007",
+     "name": "Infection of tooth (disorder)",
+     "true_rr": 4.0,
+     "gamma": 0.0354,
+     "beta": 0.3738,
+     "real_events_tar": 162,
+     "sim_null": 182,
+     "sim_effect": 735,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "AML_vs_HCTZ",
+   "t": "amlodipine",
+   "c": "hydrochlorothiazide",
+   "indication": "59621000",
+   "washout": 365,
+   "n_t": 4124,
+   "n_c": 5046,
+   "n_eligible_outcomes": 195,
+   "outcomes": [
+    {
+     "code": "93761005",
+     "name": "Primary malignant neoplasm of colon (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.2048,
+     "beta": 0.1703,
+     "real_events_tar": 5,
+     "sim_null": 116,
+     "sim_effect": 0,
+     "modules": [
+      "colorectal_cancer"
+     ]
+    },
+    {
+     "code": "156073000",
+     "name": "Complete miscarriage (disorder)",
+     "true_rr": 1.0,
+     "gamma": -0.0052,
+     "beta": 0.2308,
+     "real_events_tar": 24,
+     "sim_null": 134,
+     "sim_effect": 0,
+     "modules": [
+      "pregnancy"
+     ]
+    },
+    {
+     "code": "263102004",
+     "name": "Fracture subluxation of wrist (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.3303,
+     "beta": 0.3035,
+     "real_events_tar": 7,
+     "sim_null": 181,
+     "sim_effect": 0,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "90560007",
+     "name": "Gout",
+     "true_rr": 1.0,
+     "gamma": 0.0816,
+     "beta": 0.2255,
+     "real_events_tar": 3,
+     "sim_null": 163,
+     "sim_effect": 0,
+     "modules": [
+      "gout"
+     ]
+    },
+    {
+     "code": "446096008",
+     "name": "Perennial allergic rhinitis (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.2346,
+     "beta": 0.3031,
+     "real_events_tar": 0,
+     "sim_null": 87,
+     "sim_effect": 0,
+     "modules": [
+      "allergic_rhinitis"
+     ]
+    },
+    {
+     "code": "79586000",
+     "name": "Tubal pregnancy (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.1889,
+     "beta": 0.3791,
+     "real_events_tar": 5,
+     "sim_null": 140,
+     "sim_effect": 0,
+     "modules": [
+      "pregnancy"
+     ]
+    },
+    {
+     "code": "283371005",
+     "name": "Laceration of forearm (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.0899,
+     "beta": 0.1133,
+     "real_events_tar": 16,
+     "sim_null": 191,
+     "sim_effect": 0,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "36923009",
+     "name": "Major depression  single episode (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.1045,
+     "beta": 0.3511,
+     "real_events_tar": 0,
+     "sim_null": 191,
+     "sim_effect": 0,
+     "modules": [
+      "veteran_mdd"
+     ]
+    },
+    {
+     "code": "43878008",
+     "name": "Streptococcal sore throat (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.1913,
+     "beta": 0.1557,
+     "real_events_tar": 80,
+     "sim_null": 172,
+     "sim_effect": 0,
+     "modules": [
+      "sore_throat"
+     ]
+    },
+    {
+     "code": "92691004",
+     "name": "Carcinoma in situ of prostate (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.0905,
+     "beta": 0.0457,
+     "real_events_tar": 11,
+     "sim_null": 96,
+     "sim_effect": 0,
+     "modules": [
+      "veteran_prostate_cancer"
+     ]
+    },
+    {
+     "code": "428251008",
+     "name": "History of appendectomy (situation)",
+     "true_rr": 1.0,
+     "gamma": 0.2828,
+     "beta": 0.1088,
+     "real_events_tar": 8,
+     "sim_null": 106,
+     "sim_effect": 0,
+     "modules": [
+      "appendicitis"
+     ]
+    },
+    {
+     "code": "706870000",
+     "name": "Acute pulmonary embolism (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.1112,
+     "beta": 0.201,
+     "real_events_tar": 2,
+     "sim_null": 138,
+     "sim_effect": 0,
+     "modules": [
+      "covid19",
+      "covid19/admission",
+      "covid19/diagnose_blood_clot",
+      "covid19/infection"
+     ]
+    },
+    {
+     "code": "58150001",
+     "name": "Fracture of clavicle (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.1128,
+     "beta": 0.1354,
+     "real_events_tar": 17,
+     "sim_null": 136,
+     "sim_effect": 0,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "109838007",
+     "name": "Overlapping malignant neoplasm of colon (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.303,
+     "beta": 0.1714,
+     "real_events_tar": 5,
+     "sim_null": 144,
+     "sim_effect": 0,
+     "modules": [
+      "colorectal_cancer"
+     ]
+    },
+    {
+     "code": "26929004",
+     "name": "Alzheimer's disease (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.2151,
+     "beta": 0.3295,
+     "real_events_tar": 6,
+     "sim_null": 76,
+     "sim_effect": 0,
+     "modules": [
+      "dementia"
+     ]
+    },
+    {
+     "code": "62106007",
+     "name": "Concussion with no loss of consciousness (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.1683,
+     "beta": 0.2938,
+     "real_events_tar": 42,
+     "sim_null": 216,
+     "sim_effect": 0,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "398254007",
+     "name": "Pre-eclampsia (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.3258,
+     "beta": 0.2316,
+     "real_events_tar": 7,
+     "sim_null": 199,
+     "sim_effect": 0,
+     "modules": [
+      "pregnancy"
+     ]
+    },
+    {
+     "code": "47200007",
+     "name": "High risk pregnancy (finding)",
+     "true_rr": 1.0,
+     "gamma": 0.0351,
+     "beta": 0.3929,
+     "real_events_tar": 0,
+     "sim_null": 91,
+     "sim_effect": 0,
+     "modules": [
+      "pregnancy"
+     ]
+    },
+    {
+     "code": "24079001",
+     "name": "Atopic dermatitis (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.2752,
+     "beta": 0.3161,
+     "real_events_tar": 0,
+     "sim_null": 139,
+     "sim_effect": 0,
+     "modules": [
+      "dermatitis"
+     ]
+    },
+    {
+     "code": "230745008",
+     "name": "Hydrocephalus (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.0152,
+     "beta": 0.2662,
+     "real_events_tar": 0,
+     "sim_null": 151,
+     "sim_effect": 0,
+     "modules": [
+      "spina_bifida"
+     ]
+    },
+    {
+     "code": "11625007",
+     "name": "Torus mandibularis (disorder)",
+     "true_rr": 1.0,
+     "gamma": -0.0674,
+     "beta": 0.0623,
+     "real_events_tar": 1,
+     "sim_null": 188,
+     "sim_effect": 0,
+     "modules": [
+      "dentures"
+     ]
+    },
+    {
+     "code": "267253006",
+     "name": "Fetus with chromosomal abnormality (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.3661,
+     "beta": 0.2673,
+     "real_events_tar": 4,
+     "sim_null": 197,
+     "sim_effect": 0,
+     "modules": [
+      "pregnancy"
+     ]
+    },
+    {
+     "code": "171131006",
+     "name": "Meningocele (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.2826,
+     "beta": 0.2622,
+     "real_events_tar": 0,
+     "sim_null": 115,
+     "sim_effect": 0,
+     "modules": [
+      "spina_bifida"
+     ]
+    },
+    {
+     "code": "86406008",
+     "name": "Human immunodeficiency virus infection (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.2385,
+     "beta": 0.4237,
+     "real_events_tar": 1,
+     "sim_null": 126,
+     "sim_effect": 0,
+     "modules": [
+      "hiv_diagnosis"
+     ]
+    },
+    {
+     "code": "367498001",
+     "name": "Seasonal allergic rhinitis (disorder)",
+     "true_rr": 1.0,
+     "gamma": 0.2577,
+     "beta": 0.2845,
+     "real_events_tar": 0,
+     "sim_null": 239,
+     "sim_effect": 0,
+     "modules": [
+      "allergic_rhinitis"
+     ]
+    },
+    {
+     "code": "278602001",
+     "name": "Loose dental filling (finding)",
+     "true_rr": 1.5,
+     "gamma": 0.2403,
+     "beta": 0.2374,
+     "real_events_tar": 131,
+     "sim_null": 231,
+     "sim_effect": 114,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "127295002",
+     "name": "Traumatic brain injury (disorder)",
+     "true_rr": 1.5,
+     "gamma": 0.0213,
+     "beta": 0.3189,
+     "real_events_tar": 0,
+     "sim_null": 212,
+     "sim_effect": 64,
+     "modules": [
+      "mTBI"
+     ]
+    },
+    {
+     "code": "6072007",
+     "name": "Bleeding from anus (disorder)",
+     "true_rr": 1.5,
+     "gamma": 0.2499,
+     "beta": 0.3227,
+     "real_events_tar": 1,
+     "sim_null": 226,
+     "sim_effect": 52,
+     "modules": [
+      "colorectal_cancer"
+     ]
+    },
+    {
+     "code": "230265002",
+     "name": "Familial Alzheimer's disease of early onset (disorder)",
+     "true_rr": 1.5,
+     "gamma": 0.0768,
+     "beta": 0.2281,
+     "real_events_tar": 1,
+     "sim_null": 136,
+     "sim_effect": 31,
+     "modules": [
+      "dementia"
+     ]
+    },
+    {
+     "code": "87628006",
+     "name": "Bacterial infectious disease (disorder)",
+     "true_rr": 1.5,
+     "gamma": 0.2007,
+     "beta": 0.3393,
+     "real_events_tar": 0,
+     "sim_null": 157,
+     "sim_effect": 45,
+     "modules": [
+      "covid19",
+      "covid19/admission",
+      "covid19/diagnose_bacterial_infection",
+      "covid19/infection"
+     ]
+    },
+    {
+     "code": "403191005",
+     "name": "Partial thickness burn (disorder)",
+     "true_rr": 1.5,
+     "gamma": 0.2707,
+     "beta": 0.21,
+     "real_events_tar": 9,
+     "sim_null": 183,
+     "sim_effect": 66,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "307731004",
+     "name": "Injury of tendon of the rotator cuff of shoulder (disorder)",
+     "true_rr": 1.5,
+     "gamma": 0.1928,
+     "beta": 0.2749,
+     "real_events_tar": 10,
+     "sim_null": 188,
+     "sim_effect": 63,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "67811000119102",
+     "name": "Primary small cell malignant neoplasm of lung  TNM stage 1 (disorder)",
+     "true_rr": 1.5,
+     "gamma": 0.2795,
+     "beta": 0.3277,
+     "real_events_tar": 0,
+     "sim_null": 82,
+     "sim_effect": 20,
+     "modules": [
+      "lung_cancer",
+      "veteran_lung_cancer"
+     ]
+    },
+    {
+     "code": "254637007",
+     "name": "Non-small cell lung cancer (disorder)",
+     "true_rr": 2.0,
+     "gamma": 0.1306,
+     "beta": 0.2038,
+     "real_events_tar": 2,
+     "sim_null": 240,
+     "sim_effect": 102,
+     "modules": [
+      "lung_cancer",
+      "veteran_lung_cancer"
+     ]
+    },
+    {
+     "code": "120991000119102",
+     "name": "History of undergoing in utero procedure while a fetus (situation)",
+     "true_rr": 2.0,
+     "gamma": 0.2062,
+     "beta": 0.1311,
+     "real_events_tar": 0,
+     "sim_null": 131,
+     "sim_effect": 55,
+     "modules": [
+      "spina_bifida"
+     ]
+    },
+    {
+     "code": "203646004",
+     "name": "Adolescent idiopathic scoliosis (disorder)",
+     "true_rr": 2.0,
+     "gamma": 0.1409,
+     "beta": 0.4082,
+     "real_events_tar": 0,
+     "sim_null": 108,
+     "sim_effect": 37,
+     "modules": [
+      "AIS_From_School_Screening_to_SOSORT_Recommendations"
+     ]
+    },
+    {
+     "code": "185086009",
+     "name": "Chronic obstructive bronchitis (disorder)",
+     "true_rr": 2.0,
+     "gamma": 0.2275,
+     "beta": 0.4203,
+     "real_events_tar": 3,
+     "sim_null": 91,
+     "sim_effect": 63,
+     "modules": [
+      "copd"
+     ]
+    },
+    {
+     "code": "87433001",
+     "name": "Pulmonary emphysema (disorder)",
+     "true_rr": 2.0,
+     "gamma": 0.1899,
+     "beta": 0.0817,
+     "real_events_tar": 3,
+     "sim_null": 192,
+     "sim_effect": 120,
+     "modules": [
+      "copd"
+     ]
+    },
+    {
+     "code": "153351000119102",
+     "name": "History of peripheral stem cell transplant (situation)",
+     "true_rr": 2.0,
+     "gamma": 0.0857,
+     "beta": 0.0584,
+     "real_events_tar": 2,
+     "sim_null": 198,
+     "sim_effect": 101,
+     "modules": [
+      "bone_marrow_transplant"
+     ]
+    },
+    {
+     "code": "713197008",
+     "name": "Recurrent rectal polyp (disorder)",
+     "true_rr": 2.0,
+     "gamma": 0.3864,
+     "beta": 0.2383,
+     "real_events_tar": 14,
+     "sim_null": 218,
+     "sim_effect": 140,
+     "modules": [
+      "colorectal_cancer"
+     ]
+    },
+    {
+     "code": "1121000119107",
+     "name": "Chronic neck pain (finding)",
+     "true_rr": 2.0,
+     "gamma": 0.2967,
+     "beta": 0.2326,
+     "real_events_tar": 31,
+     "sim_null": 152,
+     "sim_effect": 84,
+     "modules": [
+      "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+     ]
+    },
+    {
+     "code": "428915008",
+     "name": "Toxoplasma gondii antibody detected (finding)",
+     "true_rr": 4.0,
+     "gamma": 0.0342,
+     "beta": 0.2901,
+     "real_events_tar": 0,
+     "sim_null": 129,
+     "sim_effect": 165,
+     "modules": [
+      "hiv/hiv_baseline",
+      "hiv_care"
+     ]
+    },
+    {
+     "code": "698754002",
+     "name": "Chronic paralysis due to lesion of spinal cord (disorder)",
+     "true_rr": 4.0,
+     "gamma": 0.3119,
+     "beta": 0.1576,
+     "real_events_tar": 0,
+     "sim_null": 100,
+     "sim_effect": 179,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "124171000119105",
+     "name": "Chronic intractable migraine without aura (disorder)",
+     "true_rr": 4.0,
+     "gamma": 0.2789,
+     "beta": 0.3103,
+     "real_events_tar": 5,
+     "sim_null": 125,
+     "sim_effect": 228,
+     "modules": [
+      "opioid_addiction"
+     ]
+    },
+    {
+     "code": "1003755004",
+     "name": "Allergy to Hevea brasiliensis latex protein (finding)",
+     "true_rr": 4.0,
+     "gamma": 0.2701,
+     "beta": 0.3555,
+     "real_events_tar": 0,
+     "sim_null": 218,
+     "sim_effect": 355,
+     "modules": [
+      "spina_bifida"
+     ]
+    },
+    {
+     "code": "196416002",
+     "name": "Impacted molars (disorder)",
+     "true_rr": 4.0,
+     "gamma": 0.2637,
+     "beta": 0.2355,
+     "real_events_tar": 14,
+     "sim_null": 149,
+     "sim_effect": 285,
+     "modules": [
+      "opioid_addiction"
+     ]
+    },
+    {
+     "code": "161679004",
+     "name": "History of artificial joint (situation)",
+     "true_rr": 4.0,
+     "gamma": 0.265,
+     "beta": 0.2654,
+     "real_events_tar": 2,
+     "sim_null": 114,
+     "sim_effect": 190,
+     "modules": [
+      "total_joint_replacement"
+     ]
+    },
+    {
+     "code": "232353008",
+     "name": "Perennial allergic rhinitis with seasonal variation (disorder)",
+     "true_rr": 4.0,
+     "gamma": 0.2255,
+     "beta": 0.3142,
+     "real_events_tar": 0,
+     "sim_null": 96,
+     "sim_effect": 138,
+     "modules": [
+      "allergic_rhinitis"
+     ]
+    },
+    {
+     "code": "233678006",
+     "name": "Childhood asthma (disorder)",
+     "true_rr": 4.0,
+     "gamma": 0.3972,
+     "beta": 0.2505,
+     "real_events_tar": 0,
+     "sim_null": 154,
+     "sim_effect": 255,
+     "modules": [
+      "asthma"
+     ]
+    }
+   ]
+  }
+ ]
+}

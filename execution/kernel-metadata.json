@@ -1,0 +1,13 @@
+{
+  "id": "YOUR_KAGGLE_USERNAME/rwe-agent-@@MODE@@",
+  "title": "rwe-agent-@@MODE@@",
+  "code_file": "run.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["YOUR_KAGGLE_USERNAME/@@DATA@@"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

@@ -1,0 +1,89 @@
+{
+ "status": {
+  "AML_vs_HCTZ": {
+   "answered": 282,
+   "context_overflow": 4,
+   "no_answer": 64
+  },
+  "LIS_vs_HCTZ": {
+   "answered": 297,
+   "context_overflow": 3,
+   "no_answer": 50
+  }
+ },
+ "answered_null_hr": 266,
+ "null_hr_at_forced_turn": 197,
+ "null_hr_claims_no_data": 129,
+ "null_hr_claims_empty": 56,
+ "hr_without_bounds": 2,
+ "well_formed": 311,
+ "well_formed_not_grounded": 71,
+ "well_formed_not_grounded_forced": 62,
+ "stated_method_among_clean": {
+  "sex": 88,
+  "age": 89,
+  "race": 50,
+  "no_covariates": 31,
+  "prior_conditions": 0,
+  "any_demographic": 98,
+  "propensity": 1,
+  "n": 185
+ },
+ "pairs": {
+  "AML_vs_HCTZ": {
+   "complete_nc": "61/230",
+   "complete_pc": "39/120",
+   "complete_per_nc_mean": 2.65,
+   "dup_nc": 21,
+   "dup_pc": 9,
+   "hr_exactly_1": 30,
+   "ps_method_among_clean": "0/70",
+   "median_hr_clean_by_rr": {
+    "1.0": 0.95,
+    "1.5": 1.46,
+    "2.0": 1.96,
+    "4.0": 4.05
+   },
+   "median_hr_all_by_rr": {
+    "1.0": 1.0,
+    "1.5": 1.32,
+    "2.0": 1.89,
+    "4.0": 3.86
+   },
+   "nc_mean_log_hr_clean": -0.067,
+   "nc_z_mean_sd_rms": [
+    -0.22,
+    0.6,
+    0.64
+   ]
+  },
+  "LIS_vs_HCTZ": {
+   "complete_nc": "85/230",
+   "complete_pc": "55/120",
+   "complete_per_nc_mean": 3.7,
+   "dup_nc": 18,
+   "dup_pc": 7,
+   "hr_exactly_1": 23,
+   "ps_method_among_clean": "1/115",
+   "median_hr_clean_by_rr": {
+    "1.0": 1.03,
+    "1.5": 1.53,
+    "2.0": 2.05,
+    "4.0": 3.98
+   },
+   "median_hr_all_by_rr": {
+    "1.0": 1.0,
+    "1.5": 1.53,
+    "2.0": 2.03,
+    "4.0": 3.98
+   },
+   "nc_mean_log_hr_clean": 0.055,
+   "nc_z_mean_sd_rms": [
+    0.21,
+    0.93,
+    0.95
+   ]
+  }
+ },
+ "chance_grounding": "10/2400"
+}

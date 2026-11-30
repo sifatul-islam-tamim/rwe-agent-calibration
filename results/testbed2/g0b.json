@@ -1,0 +1,77 @@
+{
+ "summary": {
+  "AML_vs_HCTZ": {
+   "nc_mean": {
+    "crude": 0.2223626986007408,
+    "s_adj": 0.18885737324953442,
+    "oracle": 0.029919391717063572
+   },
+   "nc_sd": {
+    "crude": 0.18993091793272066,
+    "s_adj": 0.18754141207171598,
+    "oracle": 0.15441376549227825
+   },
+   "nc_type1": {
+    "crude": 0.28,
+    "s_adj": 0.24,
+    "oracle": 0.04
+   },
+   "pc_bias_oracle": {
+    "1.5": 0.005736606201086118,
+    "2.0": 0.00521203798114097,
+    "4.0": 0.03660603474761448
+   },
+   "ref_null": [
+    0.22629750032543003,
+    0.05055278807206619
+   ],
+   "ref_type1": 0.24,
+   "events_median": 198.0
+  },
+  "LIS_vs_HCTZ": {
+   "nc_mean": {
+    "crude": 0.22576222043966077,
+    "s_adj": 0.13734272614670506,
+    "oracle": 0.014008841014160391
+   },
+   "nc_sd": {
+    "crude": 0.2514044481407317,
+    "s_adj": 0.2618479309272849,
+    "oracle": 0.21733156646493337
+   },
+   "nc_type1": {
+    "crude": 0.32,
+    "s_adj": 0.16,
+    "oracle": 0.12
+   },
+   "pc_bias_oracle": {
+    "1.5": -0.007806777097249813,
+    "2.0": 0.002045560361846867,
+    "4.0": 0.12437443973118956
+   },
+   "ref_null": [
+    0.08524120494478696,
+    0.08161732729527908
+   ],
+   "ref_type1": 0.04,
+   "events_median": 206.0
+  }
+ },
+ "leakage": {
+  "max_row_share_between_codes": 0.08895705521472393,
+  "rows_without_visit": 0
+ },
+ "gate": {
+  "AML_vs_HCTZ": {
+   "null_preserved": true,
+   "effect_preserved": true,
+   "systematic_error": true
+  },
+  "LIS_vs_HCTZ": {
+   "null_preserved": true,
+   "effect_preserved": false,
+   "systematic_error": true
+  },
+  "no_leakage_db": true
+ }
+}

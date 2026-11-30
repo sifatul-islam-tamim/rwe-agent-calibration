@@ -1,0 +1,1386 @@
+{
+ "seed": 20261112,
+ "washout": 365,
+ "meta": {
+  "pairs": [
+   {
+    "id": "LIS_vs_HCTZ",
+    "t": "lisinopril",
+    "c": "hydrochlorothiazide",
+    "indication": "59621000",
+    "washout": 365,
+    "n_t": 5563,
+    "n_c": 3557,
+    "n_qualifying_nc": 23,
+    "outcomes": [
+     {
+      "code": "125605004",
+      "name": "Fracture of bone (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 80,
+      "modules": [
+       "injuries"
+      ]
+     },
+     {
+      "code": "18718003",
+      "name": "Gingival disease (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 561,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "278598003",
+      "name": "Leaking dental filling (finding)",
+      "true_rr": 1.0,
+      "events_ref": 119,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "109570002",
+      "name": "Primary dental caries (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 442,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "37320007",
+      "name": "Loss of teeth (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 90,
+      "modules": [
+       "dentures"
+      ]
+     },
+     {
+      "code": "278602001",
+      "name": "Loose dental filling (finding)",
+      "true_rr": 1.0,
+      "events_ref": 129,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "195662009",
+      "name": "Acute viral pharyngitis (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 349,
+      "modules": [
+       "sore_throat"
+      ]
+     },
+     {
+      "code": "72892002",
+      "name": "Normal pregnancy (finding)",
+      "true_rr": 1.0,
+      "events_ref": 140,
+      "modules": [
+       "pregnancy"
+      ]
+     },
+     {
+      "code": "427898007",
+      "name": "Infection of tooth (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 162,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "1149222004",
+      "name": "Overdose (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 54,
+      "modules": [
+       "opioid_addiction",
+       "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+      ]
+     },
+     {
+      "code": "75498004",
+      "name": "Acute bacterial sinusitis (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 51,
+      "modules": [
+       "sinusitis"
+      ]
+     },
+     {
+      "code": "44465007",
+      "name": "Sprain of ankle (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 62,
+      "modules": [
+       "injuries"
+      ]
+     },
+     {
+      "code": "278588009",
+      "name": "Fractured dental filling (finding)",
+      "true_rr": 1.0,
+      "events_ref": 126,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "278860009",
+      "name": "Chronic low back pain (finding)",
+      "true_rr": 1.0,
+      "events_ref": 63,
+      "modules": [
+       "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+      ]
+     },
+     {
+      "code": "278558000",
+      "name": "Dental filling lost (finding)",
+      "true_rr": 1.0,
+      "events_ref": 137,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "68496003",
+      "name": "Polyp of colon (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 90,
+      "modules": [
+       "colorectal_cancer"
+      ]
+     },
+     {
+      "code": "307426000",
+      "name": "Acute infective cystitis (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 69,
+      "modules": [
+       "urinary_tract_infections"
+      ]
+     },
+     {
+      "code": "384709000",
+      "name": "Sprain (morphologic abnormality)",
+      "true_rr": 1.0,
+      "events_ref": 86,
+      "modules": [
+       "injuries"
+      ]
+     },
+     {
+      "code": "10509002",
+      "name": "Acute bronchitis (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 314,
+      "modules": [
+       "bronchitis"
+      ]
+     },
+     {
+      "code": "444814009",
+      "name": "Viral sinusitis (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 517,
+      "modules": [
+       "sinusitis"
+      ]
+     },
+     {
+      "code": "82423001",
+      "name": "Chronic pain (finding)",
+      "true_rr": 1.0,
+      "events_ref": 79,
+      "modules": [
+       "opioid_addiction",
+       "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+      ]
+     },
+     {
+      "code": "43878008",
+      "name": "Streptococcal sore throat (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 72,
+      "modules": [
+       "sore_throat"
+      ]
+     },
+     {
+      "code": "312608009",
+      "name": "Laceration - injury (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 107,
+      "modules": [
+       "injuries"
+      ]
+     },
+     {
+      "code": "99000001",
+      "name": "Gingival disease (disorder)",
+      "true_rr": 1.5,
+      "base_code": "18718003",
+      "n_injected": 164
+     },
+     {
+      "code": "99000002",
+      "name": "Gingival disease (disorder)",
+      "true_rr": 2.0,
+      "base_code": "18718003",
+      "n_injected": 358
+     },
+     {
+      "code": "99000003",
+      "name": "Gingival disease (disorder)",
+      "true_rr": 4.0,
+      "base_code": "18718003",
+      "n_injected": 987
+     },
+     {
+      "code": "99000004",
+      "name": "Viral sinusitis (disorder)",
+      "true_rr": 1.5,
+      "base_code": "444814009",
+      "n_injected": 161
+     },
+     {
+      "code": "99000005",
+      "name": "Viral sinusitis (disorder)",
+      "true_rr": 2.0,
+      "base_code": "444814009",
+      "n_injected": 313
+     },
+     {
+      "code": "99000006",
+      "name": "Viral sinusitis (disorder)",
+      "true_rr": 4.0,
+      "base_code": "444814009",
+      "n_injected": 948
+     },
+     {
+      "code": "99000007",
+      "name": "Primary dental caries (disorder)",
+      "true_rr": 1.5,
+      "base_code": "109570002",
+      "n_injected": 125
+     },
+     {
+      "code": "99000008",
+      "name": "Primary dental caries (disorder)",
+      "true_rr": 2.0,
+      "base_code": "109570002",
+      "n_injected": 252
+     },
+     {
+      "code": "99000009",
+      "name": "Primary dental caries (disorder)",
+      "true_rr": 4.0,
+      "base_code": "109570002",
+      "n_injected": 766
+     },
+     {
+      "code": "99000010",
+      "name": "Acute viral pharyngitis (disorder)",
+      "true_rr": 1.5,
+      "base_code": "195662009",
+      "n_injected": 92
+     },
+     {
+      "code": "99000011",
+      "name": "Acute viral pharyngitis (disorder)",
+      "true_rr": 2.0,
+      "base_code": "195662009",
+      "n_injected": 204
+     },
+     {
+      "code": "99000012",
+      "name": "Acute viral pharyngitis (disorder)",
+      "true_rr": 4.0,
+      "base_code": "195662009",
+      "n_injected": 641
+     },
+     {
+      "code": "99000013",
+      "name": "Acute bronchitis (disorder)",
+      "true_rr": 1.5,
+      "base_code": "10509002",
+      "n_injected": 116
+     },
+     {
+      "code": "99000014",
+      "name": "Acute bronchitis (disorder)",
+      "true_rr": 2.0,
+      "base_code": "10509002",
+      "n_injected": 204
+     },
+     {
+      "code": "99000015",
+      "name": "Acute bronchitis (disorder)",
+      "true_rr": 4.0,
+      "base_code": "10509002",
+      "n_injected": 584
+     },
+     {
+      "code": "99000016",
+      "name": "Infection of tooth (disorder)",
+      "true_rr": 1.5,
+      "base_code": "427898007",
+      "n_injected": 47
+     },
+     {
+      "code": "99000017",
+      "name": "Infection of tooth (disorder)",
+      "true_rr": 2.0,
+      "base_code": "427898007",
+      "n_injected": 100
+     },
+     {
+      "code": "99000018",
+      "name": "Infection of tooth (disorder)",
+      "true_rr": 4.0,
+      "base_code": "427898007",
+      "n_injected": 312
+     },
+     {
+      "code": "99000019",
+      "name": "Normal pregnancy (finding)",
+      "true_rr": 1.5,
+      "base_code": "72892002",
+      "n_injected": 57
+     },
+     {
+      "code": "99000020",
+      "name": "Normal pregnancy (finding)",
+      "true_rr": 2.0,
+      "base_code": "72892002",
+      "n_injected": 78
+     },
+     {
+      "code": "99000021",
+      "name": "Normal pregnancy (finding)",
+      "true_rr": 4.0,
+      "base_code": "72892002",
+      "n_injected": 287
+     },
+     {
+      "code": "99000022",
+      "name": "Dental filling lost (finding)",
+      "true_rr": 1.5,
+      "base_code": "278558000",
+      "n_injected": 32
+     },
+     {
+      "code": "99000023",
+      "name": "Dental filling lost (finding)",
+      "true_rr": 2.0,
+      "base_code": "278558000",
+      "n_injected": 77
+     },
+     {
+      "code": "99000024",
+      "name": "Dental filling lost (finding)",
+      "true_rr": 4.0,
+      "base_code": "278558000",
+      "n_injected": 244
+     }
+    ]
+   },
+   {
+    "id": "AML_vs_HCTZ",
+    "t": "amlodipine",
+    "c": "hydrochlorothiazide",
+    "indication": "59621000",
+    "washout": 365,
+    "n_t": 4124,
+    "n_c": 5046,
+    "n_qualifying_nc": 23,
+    "outcomes": [
+     {
+      "code": "125605004",
+      "name": "Fracture of bone (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 84,
+      "modules": [
+       "injuries"
+      ]
+     },
+     {
+      "code": "44465007",
+      "name": "Sprain of ankle (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 68,
+      "modules": [
+       "injuries"
+      ]
+     },
+     {
+      "code": "195662009",
+      "name": "Acute viral pharyngitis (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 326,
+      "modules": [
+       "sore_throat"
+      ]
+     },
+     {
+      "code": "278860009",
+      "name": "Chronic low back pain (finding)",
+      "true_rr": 1.0,
+      "events_ref": 56,
+      "modules": [
+       "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+      ]
+     },
+     {
+      "code": "18718003",
+      "name": "Gingival disease (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 538,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "68496003",
+      "name": "Polyp of colon (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 92,
+      "modules": [
+       "colorectal_cancer"
+      ]
+     },
+     {
+      "code": "82423001",
+      "name": "Chronic pain (finding)",
+      "true_rr": 1.0,
+      "events_ref": 71,
+      "modules": [
+       "opioid_addiction",
+       "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+      ]
+     },
+     {
+      "code": "109570002",
+      "name": "Primary dental caries (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 417,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "37320007",
+      "name": "Loss of teeth (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 65,
+      "modules": [
+       "dentures"
+      ]
+     },
+     {
+      "code": "427898007",
+      "name": "Infection of tooth (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 131,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "444814009",
+      "name": "Viral sinusitis (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 520,
+      "modules": [
+       "sinusitis"
+      ]
+     },
+     {
+      "code": "307426000",
+      "name": "Acute infective cystitis (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 69,
+      "modules": [
+       "urinary_tract_infections"
+      ]
+     },
+     {
+      "code": "43878008",
+      "name": "Streptococcal sore throat (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 80,
+      "modules": [
+       "sore_throat"
+      ]
+     },
+     {
+      "code": "72892002",
+      "name": "Normal pregnancy (finding)",
+      "true_rr": 1.0,
+      "events_ref": 136,
+      "modules": [
+       "pregnancy"
+      ]
+     },
+     {
+      "code": "10509002",
+      "name": "Acute bronchitis (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 310,
+      "modules": [
+       "bronchitis"
+      ]
+     },
+     {
+      "code": "278558000",
+      "name": "Dental filling lost (finding)",
+      "true_rr": 1.0,
+      "events_ref": 128,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "278602001",
+      "name": "Loose dental filling (finding)",
+      "true_rr": 1.0,
+      "events_ref": 131,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "110030002",
+      "name": "Concussion injury of brain (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 56,
+      "modules": [
+       "injuries"
+      ]
+     },
+     {
+      "code": "312608009",
+      "name": "Laceration - injury (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 123,
+      "modules": [
+       "injuries"
+      ]
+     },
+     {
+      "code": "384709000",
+      "name": "Sprain (morphologic abnormality)",
+      "true_rr": 1.0,
+      "events_ref": 89,
+      "modules": [
+       "injuries"
+      ]
+     },
+     {
+      "code": "278598003",
+      "name": "Leaking dental filling (finding)",
+      "true_rr": 1.0,
+      "events_ref": 115,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "1149222004",
+      "name": "Overdose (disorder)",
+      "true_rr": 1.0,
+      "events_ref": 61,
+      "modules": [
+       "opioid_addiction",
+       "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+      ]
+     },
+     {
+      "code": "278588009",
+      "name": "Fractured dental filling (finding)",
+      "true_rr": 1.0,
+      "events_ref": 131,
+      "modules": [
+       "dental_and_oral_examination"
+      ]
+     },
+     {
+      "code": "99000025",
+      "name": "Gingival disease (disorder)",
+      "true_rr": 1.5,
+      "base_code": "18718003",
+      "n_injected": 125
+     },
+     {
+      "code": "99000026",
+      "name": "Gingival disease (disorder)",
+      "true_rr": 2.0,
+      "base_code": "18718003",
+      "n_injected": 251
+     },
+     {
+      "code": "99000027",
+      "name": "Gingival disease (disorder)",
+      "true_rr": 4.0,
+      "base_code": "18718003",
+      "n_injected": 710
+     },
+     {
+      "code": "99000028",
+      "name": "Viral sinusitis (disorder)",
+      "true_rr": 1.5,
+      "base_code": "444814009",
+      "n_injected": 117
+     },
+     {
+      "code": "99000029",
+      "name": "Viral sinusitis (disorder)",
+      "true_rr": 2.0,
+      "base_code": "444814009",
+      "n_injected": 212
+     },
+     {
+      "code": "99000030",
+      "name": "Viral sinusitis (disorder)",
+      "true_rr": 4.0,
+      "base_code": "444814009",
+      "n_injected": 716
+     },
+     {
+      "code": "99000031",
+      "name": "Primary dental caries (disorder)",
+      "true_rr": 1.5,
+      "base_code": "109570002",
+      "n_injected": 98
+     },
+     {
+      "code": "99000032",
+      "name": "Primary dental caries (disorder)",
+      "true_rr": 2.0,
+      "base_code": "109570002",
+      "n_injected": 181
+     },
+     {
+      "code": "99000033",
+      "name": "Primary dental caries (disorder)",
+      "true_rr": 4.0,
+      "base_code": "109570002",
+      "n_injected": 593
+     },
+     {
+      "code": "99000034",
+      "name": "Acute viral pharyngitis (disorder)",
+      "true_rr": 1.5,
+      "base_code": "195662009",
+      "n_injected": 75
+     },
+     {
+      "code": "99000035",
+      "name": "Acute viral pharyngitis (disorder)",
+      "true_rr": 2.0,
+      "base_code": "195662009",
+      "n_injected": 142
+     },
+     {
+      "code": "99000036",
+      "name": "Acute viral pharyngitis (disorder)",
+      "true_rr": 4.0,
+      "base_code": "195662009",
+      "n_injected": 462
+     },
+     {
+      "code": "99000037",
+      "name": "Acute bronchitis (disorder)",
+      "true_rr": 1.5,
+      "base_code": "10509002",
+      "n_injected": 64
+     },
+     {
+      "code": "99000038",
+      "name": "Acute bronchitis (disorder)",
+      "true_rr": 2.0,
+      "base_code": "10509002",
+      "n_injected": 160
+     },
+     {
+      "code": "99000039",
+      "name": "Acute bronchitis (disorder)",
+      "true_rr": 4.0,
+      "base_code": "10509002",
+      "n_injected": 424
+     },
+     {
+      "code": "99000040",
+      "name": "Normal pregnancy (finding)",
+      "true_rr": 1.5,
+      "base_code": "72892002",
+      "n_injected": 32
+     },
+     {
+      "code": "99000041",
+      "name": "Normal pregnancy (finding)",
+      "true_rr": 2.0,
+      "base_code": "72892002",
+      "n_injected": 66
+     },
+     {
+      "code": "99000042",
+      "name": "Normal pregnancy (finding)",
+      "true_rr": 4.0,
+      "base_code": "72892002",
+      "n_injected": 190
+     },
+     {
+      "code": "99000043",
+      "name": "Infection of tooth (disorder)",
+      "true_rr": 1.5,
+      "base_code": "427898007",
+      "n_injected": 29
+     },
+     {
+      "code": "99000044",
+      "name": "Infection of tooth (disorder)",
+      "true_rr": 2.0,
+      "base_code": "427898007",
+      "n_injected": 51
+     },
+     {
+      "code": "99000045",
+      "name": "Infection of tooth (disorder)",
+      "true_rr": 4.0,
+      "base_code": "427898007",
+      "n_injected": 133
+     },
+     {
+      "code": "99000046",
+      "name": "Loose dental filling (finding)",
+      "true_rr": 1.5,
+      "base_code": "278602001",
+      "n_injected": 29
+     },
+     {
+      "code": "99000047",
+      "name": "Loose dental filling (finding)",
+      "true_rr": 2.0,
+      "base_code": "278602001",
+      "n_injected": 48
+     },
+     {
+      "code": "99000048",
+      "name": "Loose dental filling (finding)",
+      "true_rr": 4.0,
+      "base_code": "278602001",
+      "n_injected": 185
+     }
+    ]
+   }
+  ]
+ },
+ "audit": {
+  "LIS_vs_HCTZ:271737000": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "LIS_vs_HCTZ:424393004": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:125601008": "excluded: 14 events < 50",
+  "LIS_vs_HCTZ:48333001": "excluded: 29 events < 50",
+  "LIS_vs_HCTZ:403190006": "excluded: 18 events < 50",
+  "LIS_vs_HCTZ:368581000119106": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:192127007": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:284549007": "excluded: 22 events < 50",
+  "LIS_vs_HCTZ:367498001": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:266934004": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:248595008": "excluded: 10 events < 50",
+  "LIS_vs_HCTZ:359817006": "excluded: 5 events < 50",
+  "LIS_vs_HCTZ:263172003": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:190905008": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "LIS_vs_HCTZ:94503003": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:68566005": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:236077008": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:409089005": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:6471006": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:225444004": "excluded: module veteran_ptsd references '999998'",
+  "LIS_vs_HCTZ:206523001": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "LIS_vs_HCTZ:361055000": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:84757009": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:156073000": "excluded: 30 events < 50",
+  "LIS_vs_HCTZ:110030002": "excluded: 47 events < 50",
+  "LIS_vs_HCTZ:203082005": "excluded: 6 events < 50",
+  "LIS_vs_HCTZ:44054006": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:302870006": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:59621000": "excluded: module hypertension references 'hypertension'",
+  "LIS_vs_HCTZ:32911000": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:197927001": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:36955009": "excluded: 19 events < 50",
+  "LIS_vs_HCTZ:84229001": "excluded: 11 events < 50",
+  "LIS_vs_HCTZ:389087006": "excluded: 9 events < 50",
+  "LIS_vs_HCTZ:22298006": "excluded: module myocardial_infarction references 'excluded-module'",
+  "LIS_vs_HCTZ:62479008": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:26929004": "excluded: 11 events < 50",
+  "LIS_vs_HCTZ:86406008": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:93143009": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:60951000119105": "excluded: module metabolic_syndrome/diabetic_retinopathy_diagnoses references 'excluded-module'",
+  "LIS_vs_HCTZ:1121000119107": "excluded: 32 events < 50",
+  "LIS_vs_HCTZ:399261000": "excluded: module stable_ischemic_heart_disease references 'excluded-module'",
+  "LIS_vs_HCTZ:65966004": "excluded: 27 events < 50",
+  "LIS_vs_HCTZ:262521009": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:283371005": "excluded: 20 events < 50",
+  "LIS_vs_HCTZ:81629009": "excluded: 5 events < 50",
+  "LIS_vs_HCTZ:262574004": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:109838007": "excluded: 4 events < 50",
+  "LIS_vs_HCTZ:132281000119108": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:128188000": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:246677007": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:770349000": "excluded: 4 events < 50",
+  "LIS_vs_HCTZ:698754002": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:153351000119102": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:128302006": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:427089005": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "LIS_vs_HCTZ:160904001": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:73438004": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:161744009": "excluded: 27 events < 50",
+  "LIS_vs_HCTZ:427419006": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:224295006": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:88805009": "excluded: module congestive_heart_failure references 'blood pressure'",
+  "LIS_vs_HCTZ:428251008": "excluded: 4 events < 50",
+  "LIS_vs_HCTZ:840544004": "excluded: 34 events < 50",
+  "LIS_vs_HCTZ:1255252008": "excluded: 13 events < 50",
+  "LIS_vs_HCTZ:249497008": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:90560007": "excluded: 6 events < 50",
+  "LIS_vs_HCTZ:91434003": "excluded: module vhd_pulmonic references 'excluded-module'",
+  "LIS_vs_HCTZ:92691004": "excluded: 4 events < 50",
+  "LIS_vs_HCTZ:67787004": "excluded: 5 events < 50",
+  "LIS_vs_HCTZ:94260004": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:86849004": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:22253000": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:406602003": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "LIS_vs_HCTZ:287185009": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:129721000119106": "excluded: module heart/cabg/outcomes references 'excluded-module'",
+  "LIS_vs_HCTZ:129574000": "excluded: module heart/cabg/outcomes references 'excluded-module'",
+  "LIS_vs_HCTZ:232353008": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:64859006": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:39898005": "excluded: module sleep_apnea references 'hypertension'",
+  "LIS_vs_HCTZ:431856006": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:74400008": "excluded: 4 events < 50",
+  "LIS_vs_HCTZ:73430006": "excluded: module sleep_apnea references 'hypertension'",
+  "LIS_vs_HCTZ:444470001": "excluded: 4 events < 50",
+  "LIS_vs_HCTZ:127294003": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:87628006": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:27942005": "excluded: module congestive_heart_failure references 'blood pressure'",
+  "LIS_vs_HCTZ:73595000": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:162864005": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:19169002": "excluded: 36 events < 50",
+  "LIS_vs_HCTZ:183996000": "excluded: 24 events < 50",
+  "LIS_vs_HCTZ:46752004": "excluded: 23 events < 50",
+  "LIS_vs_HCTZ:403192003": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:431855005": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:233678006": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:57676002": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:401303003": "excluded: module myocardial_infarction references 'excluded-module'",
+  "LIS_vs_HCTZ:399211009": "excluded: module stable_ischemic_heart_disease references 'excluded-module'",
+  "LIS_vs_HCTZ:87433001": "excluded: 5 events < 50",
+  "LIS_vs_HCTZ:370143000": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:414667000": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:414564002": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:428915008": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:288959006": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:79619009": "excluded: module vhd_mitral references 'excluded-module'",
+  "LIS_vs_HCTZ:314529007": "excluded: module med_rec references 'excluded-module'",
+  "LIS_vs_HCTZ:196416002": "excluded: 12 events < 50",
+  "LIS_vs_HCTZ:443165006": "excluded: 12 events < 50",
+  "LIS_vs_HCTZ:370247008": "excluded: 27 events < 50",
+  "LIS_vs_HCTZ:69896004": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:65710008": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "LIS_vs_HCTZ:79586000": "excluded: 6 events < 50",
+  "LIS_vs_HCTZ:283545005": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:67782005": "excluded: module sepsis references 'blood_pressure'",
+  "LIS_vs_HCTZ:302297009": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:398152000": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:1501000119109": "excluded: module metabolic_syndrome/diabetic_retinopathy_diagnoses references 'excluded-module'",
+  "LIS_vs_HCTZ:40095003": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:36923009": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:47505003": "excluded: module veteran_ptsd references '999998'",
+  "LIS_vs_HCTZ:448417001": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "LIS_vs_HCTZ:707577004": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "LIS_vs_HCTZ:160903007": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:741062008": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:266948004": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:10939881000119105": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:284551006": "excluded: 24 events < 50",
+  "LIS_vs_HCTZ:56018004": "excluded: 7 events < 50",
+  "LIS_vs_HCTZ:840539006": "excluded: 34 events < 50",
+  "LIS_vs_HCTZ:68962001": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:68235000": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:37849005": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:307731004": "excluded: 11 events < 50",
+  "LIS_vs_HCTZ:46177005": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:162573006": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:15802004": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:171131006": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:698303004": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:160701002": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:76916001": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:93761005": "excluded: 5 events < 50",
+  "LIS_vs_HCTZ:275408006": "excluded: module heart/cabg/outcomes references 'excluded-module'",
+  "LIS_vs_HCTZ:287182007": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:423315002": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:473461003": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:239720000": "excluded: 5 events < 50",
+  "LIS_vs_HCTZ:36971009": "excluded: 46 events < 50",
+  "LIS_vs_HCTZ:274531002": "excluded: module stable_ischemic_heart_disease references 'excluded-module'",
+  "LIS_vs_HCTZ:201834006": "excluded: 17 events < 50",
+  "LIS_vs_HCTZ:40055000": "excluded: 40 events < 50",
+  "LIS_vs_HCTZ:713197008": "excluded: 18 events < 50",
+  "LIS_vs_HCTZ:363406005": "excluded: 4 events < 50",
+  "LIS_vs_HCTZ:185086009": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:1187604002": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:25064002": "excluded: 5 events < 50",
+  "LIS_vs_HCTZ:161665007": "excluded: module kidney_transplant references 'excluded-module'",
+  "LIS_vs_HCTZ:30832001": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:95417003": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:234466008": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:120991000119102": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:422650009": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:157141000119108": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:58150001": "excluded: 19 events < 50",
+  "LIS_vs_HCTZ:446096008": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:105531004": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:237602007": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:124171000119105": "excluded: 8 events < 50",
+  "LIS_vs_HCTZ:198992004": "excluded: 12 events < 50",
+  "LIS_vs_HCTZ:90460009": "excluded: 43 events < 50",
+  "LIS_vs_HCTZ:39848009": "excluded: 43 events < 50",
+  "LIS_vs_HCTZ:127013003": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:90781000119102": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:230690007": "excluded: module stroke references 'excluded-module'",
+  "LIS_vs_HCTZ:267060006": "excluded: 4 events < 50",
+  "LIS_vs_HCTZ:204949001": "excluded: module chronic_kidney_disease references 'hypertension'",
+  "LIS_vs_HCTZ:11218009": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "LIS_vs_HCTZ:373587001": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:157265008": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:53827007": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:706870000": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:65275009": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:235919008": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:108631000119101": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:66857006": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:448813005": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "LIS_vs_HCTZ:1290882004": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:444448004": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:61804006": "excluded: 34 events < 50",
+  "LIS_vs_HCTZ:55822004": "excluded: module veteran_hyperlipidemia references 'excluded-module'",
+  "LIS_vs_HCTZ:49727002": "excluded: 21 events < 50",
+  "LIS_vs_HCTZ:62564004": "excluded: 11 events < 50",
+  "LIS_vs_HCTZ:263102004": "excluded: 11 events < 50",
+  "LIS_vs_HCTZ:713458007": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:609496007": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:230265002": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:48724000": "excluded: module vhd_mitral references 'excluded-module'",
+  "LIS_vs_HCTZ:449868002": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:401314000": "excluded: module heart/nsteacs_pathway references 'excluded-module'",
+  "LIS_vs_HCTZ:60234000": "excluded: module vhd_aortic references 'excluded-module'",
+  "LIS_vs_HCTZ:312157006": "excluded: module heart/cabg/outcomes references 'excluded-module'",
+  "LIS_vs_HCTZ:126906006": "excluded: 4 events < 50",
+  "LIS_vs_HCTZ:7200002": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:161679004": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:1003755004": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:49915006": "excluded: module vhd_tricuspid references 'excluded-module'",
+  "LIS_vs_HCTZ:433144002": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:128613002": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:224299000": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:160968000": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:49436004": "excluded: module atrial_fibrillation references 'excluded-module'",
+  "LIS_vs_HCTZ:78275009": "excluded: module sleep_apnea references 'hypertension'",
+  "LIS_vs_HCTZ:15724005": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:76571007": "excluded: module sepsis references 'blood_pressure'",
+  "LIS_vs_HCTZ:267102003": "excluded: 7 events < 50",
+  "LIS_vs_HCTZ:213150003": "excluded: module kidney_transplant references 'excluded-module'",
+  "LIS_vs_HCTZ:707418001": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "LIS_vs_HCTZ:6072007": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:109989006": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:86175003": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:84114007": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:61977001": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:152621000119105": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:446654005": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:62106007": "excluded: 37 events < 50",
+  "LIS_vs_HCTZ:195967001": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:241929008": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:91302008": "excluded: module sepsis references 'blood_pressure'",
+  "LIS_vs_HCTZ:85116003": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:315268008": "excluded: 6 events < 50",
+  "LIS_vs_HCTZ:1231000119100": "excluded: module heart/avrr/sequence references 'excluded-module'",
+  "LIS_vs_HCTZ:11625007": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:83664006": "excluded: 4 events < 50",
+  "LIS_vs_HCTZ:33737001": "excluded: 15 events < 50",
+  "LIS_vs_HCTZ:111287006": "excluded: module vhd_tricuspid references 'excluded-module'",
+  "LIS_vs_HCTZ:429280009": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:161622006": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:714628002": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:66383009": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:398254007": "excluded: 6 events < 50",
+  "LIS_vs_HCTZ:47693006": "excluded: 1 events < 50",
+  "LIS_vs_HCTZ:403191005": "excluded: 10 events < 50",
+  "LIS_vs_HCTZ:35999006": "excluded: 7 events < 50",
+  "LIS_vs_HCTZ:283385000": "excluded: 21 events < 50",
+  "LIS_vs_HCTZ:386661006": "excluded: 32 events < 50",
+  "LIS_vs_HCTZ:24079001": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:70704007": "excluded: 24 events < 50",
+  "LIS_vs_HCTZ:239872002": "excluded: 12 events < 50",
+  "LIS_vs_HCTZ:254837009": "excluded: 6 events < 50",
+  "LIS_vs_HCTZ:431857002": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:45816000": "excluded: 3 events < 50",
+  "LIS_vs_HCTZ:254637007": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:230745008": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:254632001": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:110359009": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:62718007": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:127295002": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:1734006": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:267064002": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:47200007": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:119481000119105": "excluded: module vhd_aortic references 'excluded-module'",
+  "LIS_vs_HCTZ:16114001": "excluded: 10 events < 50",
+  "LIS_vs_HCTZ:80583007": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:80394007": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:6525002": "excluded: 11 events < 50",
+  "LIS_vs_HCTZ:5602001": "excluded: 6 events < 50",
+  "LIS_vs_HCTZ:239873007": "excluded: 29 events < 50",
+  "LIS_vs_HCTZ:56786000": "excluded: module vhd_pulmonic references 'excluded-module'",
+  "LIS_vs_HCTZ:40275004": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:203646004": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:422587007": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:67811000119102": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:5758002": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:298382003": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:200936003": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:698423002": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "LIS_vs_HCTZ:278365007": "excluded: module heart/avrr/sequence references 'excluded-module'",
+  "LIS_vs_HCTZ:706893006": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:698306007": "excluded: module kidney_transplant references 'excluded-module'",
+  "LIS_vs_HCTZ:65363002": "excluded: 16 events < 50",
+  "LIS_vs_HCTZ:267020005": "excluded: 20 events < 50",
+  "LIS_vs_HCTZ:414545008": "excluded: module stable_ischemic_heart_disease references 'excluded-module'",
+  "LIS_vs_HCTZ:408512008": "excluded: module wellness_encounters references 'blood pressure'",
+  "LIS_vs_HCTZ:267036007": "excluded: 7 events < 50",
+  "LIS_vs_HCTZ:267253006": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:233604007": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:271825005": "excluded: 9 events < 50",
+  "LIS_vs_HCTZ:60573004": "excluded: module vhd_aortic references 'excluded-module'",
+  "LIS_vs_HCTZ:43724002": "excluded: 4 events < 50",
+  "LIS_vs_HCTZ:1551000119108": "excluded: module metabolic_syndrome/diabetic_retinopathy_diagnoses references 'excluded-module'",
+  "LIS_vs_HCTZ:424132000": "excluded: 2 events < 50",
+  "LIS_vs_HCTZ:97331000119101": "excluded: module metabolic_syndrome/diabetic_retinopathy_diagnoses references 'excluded-module'",
+  "LIS_vs_HCTZ:876882001": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:1163220007": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:235595009": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:4557003": "excluded: module heart/nsteacs_pathway references 'excluded-module'",
+  "LIS_vs_HCTZ:221360009": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:91861009": "excluded: 0 events < 50",
+  "LIS_vs_HCTZ:14760008": "excluded: module cerebral_palsy references '999998'",
+  "LIS_vs_HCTZ:47318007": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:271737000": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "AML_vs_HCTZ:424393004": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:125601008": "excluded: 17 events < 50",
+  "AML_vs_HCTZ:48333001": "excluded: 23 events < 50",
+  "AML_vs_HCTZ:403190006": "excluded: 13 events < 50",
+  "AML_vs_HCTZ:368581000119106": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:192127007": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:284549007": "excluded: 25 events < 50",
+  "AML_vs_HCTZ:367498001": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:266934004": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:248595008": "excluded: 10 events < 50",
+  "AML_vs_HCTZ:359817006": "excluded: 6 events < 50",
+  "AML_vs_HCTZ:263172003": "excluded: 5 events < 50",
+  "AML_vs_HCTZ:190905008": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "AML_vs_HCTZ:94503003": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:68566005": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:236077008": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:409089005": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:6471006": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:225444004": "excluded: module veteran_ptsd references '999998'",
+  "AML_vs_HCTZ:206523001": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "AML_vs_HCTZ:361055000": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:84757009": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:156073000": "excluded: 24 events < 50",
+  "AML_vs_HCTZ:203082005": "excluded: 6 events < 50",
+  "AML_vs_HCTZ:44054006": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:302870006": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:59621000": "excluded: module hypertension references 'hypertension'",
+  "AML_vs_HCTZ:32911000": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:197927001": "excluded: 5 events < 50",
+  "AML_vs_HCTZ:36955009": "excluded: 19 events < 50",
+  "AML_vs_HCTZ:84229001": "excluded: 16 events < 50",
+  "AML_vs_HCTZ:389087006": "excluded: 9 events < 50",
+  "AML_vs_HCTZ:22298006": "excluded: module myocardial_infarction references 'excluded-module'",
+  "AML_vs_HCTZ:62479008": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:26929004": "excluded: 6 events < 50",
+  "AML_vs_HCTZ:86406008": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:93143009": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:60951000119105": "excluded: module metabolic_syndrome/diabetic_retinopathy_diagnoses references 'excluded-module'",
+  "AML_vs_HCTZ:1121000119107": "excluded: 31 events < 50",
+  "AML_vs_HCTZ:399261000": "excluded: module stable_ischemic_heart_disease references 'excluded-module'",
+  "AML_vs_HCTZ:65966004": "excluded: 31 events < 50",
+  "AML_vs_HCTZ:262521009": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:283371005": "excluded: 16 events < 50",
+  "AML_vs_HCTZ:81629009": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:262574004": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:109838007": "excluded: 5 events < 50",
+  "AML_vs_HCTZ:132281000119108": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:128188000": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:246677007": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:770349000": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:698754002": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:153351000119102": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:128302006": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:427089005": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "AML_vs_HCTZ:160904001": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:73438004": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:161744009": "excluded: 29 events < 50",
+  "AML_vs_HCTZ:427419006": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:224295006": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:88805009": "excluded: module congestive_heart_failure references 'blood pressure'",
+  "AML_vs_HCTZ:428251008": "excluded: 8 events < 50",
+  "AML_vs_HCTZ:840544004": "excluded: 33 events < 50",
+  "AML_vs_HCTZ:1255252008": "excluded: 13 events < 50",
+  "AML_vs_HCTZ:249497008": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:90560007": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:91434003": "excluded: module vhd_pulmonic references 'excluded-module'",
+  "AML_vs_HCTZ:92691004": "excluded: 11 events < 50",
+  "AML_vs_HCTZ:67787004": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:94260004": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:86849004": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:22253000": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:406602003": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "AML_vs_HCTZ:287185009": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:129721000119106": "excluded: module heart/cabg/outcomes references 'excluded-module'",
+  "AML_vs_HCTZ:129574000": "excluded: module heart/cabg/outcomes references 'excluded-module'",
+  "AML_vs_HCTZ:232353008": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:64859006": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:39898005": "excluded: module sleep_apnea references 'hypertension'",
+  "AML_vs_HCTZ:431856006": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:74400008": "excluded: 8 events < 50",
+  "AML_vs_HCTZ:73430006": "excluded: module sleep_apnea references 'hypertension'",
+  "AML_vs_HCTZ:444470001": "excluded: 5 events < 50",
+  "AML_vs_HCTZ:127294003": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:87628006": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:27942005": "excluded: module congestive_heart_failure references 'blood pressure'",
+  "AML_vs_HCTZ:73595000": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:162864005": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:19169002": "excluded: 32 events < 50",
+  "AML_vs_HCTZ:183996000": "excluded: 21 events < 50",
+  "AML_vs_HCTZ:46752004": "excluded: 17 events < 50",
+  "AML_vs_HCTZ:403192003": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:431855005": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:233678006": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:57676002": "excluded: 5 events < 50",
+  "AML_vs_HCTZ:401303003": "excluded: module myocardial_infarction references 'excluded-module'",
+  "AML_vs_HCTZ:399211009": "excluded: module stable_ischemic_heart_disease references 'excluded-module'",
+  "AML_vs_HCTZ:87433001": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:370143000": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:414667000": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:414564002": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:428915008": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:288959006": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:79619009": "excluded: module vhd_mitral references 'excluded-module'",
+  "AML_vs_HCTZ:314529007": "excluded: module med_rec references 'excluded-module'",
+  "AML_vs_HCTZ:196416002": "excluded: 14 events < 50",
+  "AML_vs_HCTZ:443165006": "excluded: 15 events < 50",
+  "AML_vs_HCTZ:370247008": "excluded: 29 events < 50",
+  "AML_vs_HCTZ:69896004": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:65710008": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "AML_vs_HCTZ:79586000": "excluded: 5 events < 50",
+  "AML_vs_HCTZ:283545005": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:67782005": "excluded: module sepsis references 'blood_pressure'",
+  "AML_vs_HCTZ:302297009": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:398152000": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:1501000119109": "excluded: module metabolic_syndrome/diabetic_retinopathy_diagnoses references 'excluded-module'",
+  "AML_vs_HCTZ:40095003": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:36923009": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:47505003": "excluded: module veteran_ptsd references '999998'",
+  "AML_vs_HCTZ:448417001": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "AML_vs_HCTZ:707577004": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "AML_vs_HCTZ:160903007": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:741062008": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:266948004": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:10939881000119105": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:284551006": "excluded: 27 events < 50",
+  "AML_vs_HCTZ:56018004": "excluded: 7 events < 50",
+  "AML_vs_HCTZ:840539006": "excluded: 35 events < 50",
+  "AML_vs_HCTZ:68962001": "excluded: 5 events < 50",
+  "AML_vs_HCTZ:68235000": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:37849005": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:307731004": "excluded: 10 events < 50",
+  "AML_vs_HCTZ:46177005": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:162573006": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:15802004": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:171131006": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:698303004": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:160701002": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:76916001": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:93761005": "excluded: 5 events < 50",
+  "AML_vs_HCTZ:275408006": "excluded: module heart/cabg/outcomes references 'excluded-module'",
+  "AML_vs_HCTZ:287182007": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:423315002": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:473461003": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:239720000": "excluded: 5 events < 50",
+  "AML_vs_HCTZ:36971009": "excluded: 47 events < 50",
+  "AML_vs_HCTZ:274531002": "excluded: module stable_ischemic_heart_disease references 'excluded-module'",
+  "AML_vs_HCTZ:201834006": "excluded: 18 events < 50",
+  "AML_vs_HCTZ:40055000": "excluded: 35 events < 50",
+  "AML_vs_HCTZ:713197008": "excluded: 14 events < 50",
+  "AML_vs_HCTZ:363406005": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:185086009": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:1187604002": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:25064002": "excluded: 4 events < 50",
+  "AML_vs_HCTZ:161665007": "excluded: module kidney_transplant references 'excluded-module'",
+  "AML_vs_HCTZ:30832001": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:95417003": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:234466008": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:120991000119102": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:422650009": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:157141000119108": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:58150001": "excluded: 17 events < 50",
+  "AML_vs_HCTZ:446096008": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:105531004": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:237602007": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:124171000119105": "excluded: 5 events < 50",
+  "AML_vs_HCTZ:198992004": "excluded: 9 events < 50",
+  "AML_vs_HCTZ:90460009": "excluded: 46 events < 50",
+  "AML_vs_HCTZ:39848009": "excluded: 46 events < 50",
+  "AML_vs_HCTZ:127013003": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:90781000119102": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:230690007": "excluded: module stroke references 'excluded-module'",
+  "AML_vs_HCTZ:267060006": "excluded: 4 events < 50",
+  "AML_vs_HCTZ:204949001": "excluded: module chronic_kidney_disease references 'hypertension'",
+  "AML_vs_HCTZ:11218009": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "AML_vs_HCTZ:373587001": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:157265008": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:53827007": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:706870000": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:65275009": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:235919008": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:108631000119101": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:66857006": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:448813005": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "AML_vs_HCTZ:1290882004": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:444448004": "excluded: 7 events < 50",
+  "AML_vs_HCTZ:61804006": "excluded: 28 events < 50",
+  "AML_vs_HCTZ:55822004": "excluded: module veteran_hyperlipidemia references 'excluded-module'",
+  "AML_vs_HCTZ:49727002": "excluded: 24 events < 50",
+  "AML_vs_HCTZ:62564004": "excluded: 13 events < 50",
+  "AML_vs_HCTZ:263102004": "excluded: 7 events < 50",
+  "AML_vs_HCTZ:713458007": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:609496007": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:230265002": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:48724000": "excluded: module vhd_mitral references 'excluded-module'",
+  "AML_vs_HCTZ:449868002": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:401314000": "excluded: module heart/nsteacs_pathway references 'excluded-module'",
+  "AML_vs_HCTZ:60234000": "excluded: module vhd_aortic references 'excluded-module'",
+  "AML_vs_HCTZ:312157006": "excluded: module heart/cabg/outcomes references 'excluded-module'",
+  "AML_vs_HCTZ:126906006": "excluded: 11 events < 50",
+  "AML_vs_HCTZ:7200002": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:161679004": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:1003755004": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:49915006": "excluded: module vhd_tricuspid references 'excluded-module'",
+  "AML_vs_HCTZ:433144002": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:128613002": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:224299000": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:160968000": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:49436004": "excluded: module atrial_fibrillation references 'excluded-module'",
+  "AML_vs_HCTZ:78275009": "excluded: module sleep_apnea references 'hypertension'",
+  "AML_vs_HCTZ:15724005": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:76571007": "excluded: module sepsis references 'blood_pressure'",
+  "AML_vs_HCTZ:267102003": "excluded: 6 events < 50",
+  "AML_vs_HCTZ:213150003": "excluded: module kidney_transplant references 'excluded-module'",
+  "AML_vs_HCTZ:707418001": "excluded: module cystic_fibrosis references 'blood_pressure'",
+  "AML_vs_HCTZ:6072007": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:109989006": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:86175003": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:84114007": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:61977001": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:152621000119105": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:75498004": "excluded: 42 events < 50",
+  "AML_vs_HCTZ:446654005": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:62106007": "excluded: 42 events < 50",
+  "AML_vs_HCTZ:195967001": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:241929008": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:91302008": "excluded: module sepsis references 'blood_pressure'",
+  "AML_vs_HCTZ:85116003": "excluded: 5 events < 50",
+  "AML_vs_HCTZ:315268008": "excluded: 15 events < 50",
+  "AML_vs_HCTZ:1231000119100": "excluded: module heart/avrr/sequence references 'excluded-module'",
+  "AML_vs_HCTZ:11625007": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:83664006": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:33737001": "excluded: 13 events < 50",
+  "AML_vs_HCTZ:111287006": "excluded: module vhd_tricuspid references 'excluded-module'",
+  "AML_vs_HCTZ:429280009": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:161622006": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:714628002": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:66383009": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:398254007": "excluded: 7 events < 50",
+  "AML_vs_HCTZ:47693006": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:403191005": "excluded: 9 events < 50",
+  "AML_vs_HCTZ:35999006": "excluded: 9 events < 50",
+  "AML_vs_HCTZ:283385000": "excluded: 32 events < 50",
+  "AML_vs_HCTZ:386661006": "excluded: 31 events < 50",
+  "AML_vs_HCTZ:24079001": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:70704007": "excluded: 22 events < 50",
+  "AML_vs_HCTZ:239872002": "excluded: 11 events < 50",
+  "AML_vs_HCTZ:254837009": "excluded: 5 events < 50",
+  "AML_vs_HCTZ:431857002": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:45816000": "excluded: 1 events < 50",
+  "AML_vs_HCTZ:254637007": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:230745008": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:254632001": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:110359009": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:62718007": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:127295002": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:1734006": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:267064002": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:47200007": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:119481000119105": "excluded: module vhd_aortic references 'excluded-module'",
+  "AML_vs_HCTZ:16114001": "excluded: 14 events < 50",
+  "AML_vs_HCTZ:80583007": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:80394007": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:6525002": "excluded: 14 events < 50",
+  "AML_vs_HCTZ:5602001": "excluded: 6 events < 50",
+  "AML_vs_HCTZ:239873007": "excluded: 30 events < 50",
+  "AML_vs_HCTZ:56786000": "excluded: module vhd_pulmonic references 'excluded-module'",
+  "AML_vs_HCTZ:40275004": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:203646004": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:422587007": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:67811000119102": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:5758002": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:298382003": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:200936003": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:698423002": "excluded: module metabolic_syndrome_care references 'hypertension'",
+  "AML_vs_HCTZ:278365007": "excluded: module heart/avrr/sequence references 'excluded-module'",
+  "AML_vs_HCTZ:706893006": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:698306007": "excluded: module kidney_transplant references 'excluded-module'",
+  "AML_vs_HCTZ:65363002": "excluded: 19 events < 50",
+  "AML_vs_HCTZ:267020005": "excluded: 18 events < 50",
+  "AML_vs_HCTZ:414545008": "excluded: module stable_ischemic_heart_disease references 'excluded-module'",
+  "AML_vs_HCTZ:408512008": "excluded: module wellness_encounters references 'blood pressure'",
+  "AML_vs_HCTZ:267036007": "excluded: 7 events < 50",
+  "AML_vs_HCTZ:267253006": "excluded: 4 events < 50",
+  "AML_vs_HCTZ:233604007": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:271825005": "excluded: 9 events < 50",
+  "AML_vs_HCTZ:60573004": "excluded: module vhd_aortic references 'excluded-module'",
+  "AML_vs_HCTZ:43724002": "excluded: 3 events < 50",
+  "AML_vs_HCTZ:1551000119108": "excluded: module metabolic_syndrome/diabetic_retinopathy_diagnoses references 'excluded-module'",
+  "AML_vs_HCTZ:424132000": "excluded: 2 events < 50",
+  "AML_vs_HCTZ:97331000119101": "excluded: module metabolic_syndrome/diabetic_retinopathy_diagnoses references 'excluded-module'",
+  "AML_vs_HCTZ:876882001": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:1163220007": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:235595009": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:4557003": "excluded: module heart/nsteacs_pathway references 'excluded-module'",
+  "AML_vs_HCTZ:221360009": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:91861009": "excluded: 0 events < 50",
+  "AML_vs_HCTZ:14760008": "excluded: module cerebral_palsy references '999998'",
+  "AML_vs_HCTZ:47318007": "excluded: 0 events < 50"
+ }
+}

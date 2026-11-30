@@ -1,0 +1,28 @@
+# Large binary artefacts (see README, "Files not in this repository")
+*.duckdb
+*.duckdb.wal
+*.jar
+data/synthea_out*/
+
+# Written during reproduction
+**/tasks_full.jsonl
+execution/build/
+execution/runs/
+execution/resume-*/
+execution/datasets/*/tasks_*.jsonl
+execution/runs_orchestrate.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Manuscript files
+paper/paper.*

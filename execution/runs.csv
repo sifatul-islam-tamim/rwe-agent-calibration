@@ -1,0 +1,9 @@
+job,kaggle_mode,description,model,helpers,runner,concurrency,runs,dataset,results
+pilot_7b,pilot,"Pilot, 7B model without helpers",Qwen/Qwen2.5-Coder-7B-Instruct-AWQ,no,execution/runner_versions/pilot_7b.py,25,50,rwe-agent-data,results/pilot_7b
+pilot_7b_helpers,pilot-tools,"Pilot, 7B model with helpers",Qwen/Qwen2.5-Coder-7B-Instruct-AWQ,yes,execution/runner_versions/pilot_7b_helpers.py,25,50,rwe-agent-data,results/pilot_7b_helpers
+pilot_14b,pilot-14b,"Pilot, 14B model without helpers (did not finish within the GPU session; no output)",Qwen/Qwen2.5-Coder-14B-Instruct-AWQ,no,execution/runner_versions/pilot_14b.py,16,50,rwe-agent-data,
+pilot_14b_helpers,pilot-14b-tools,"Pilot, 14B model with helpers",Qwen/Qwen2.5-Coder-14B-Instruct-AWQ,yes,execution/runner_versions/pilot_14b.py,16,50,rwe-agent-data,results/pilot_14b_helpers
+testbed1_lisinopril,full-lis,"Test bed 1, lisinopril versus HCTZ",Qwen/Qwen2.5-Coder-14B-Instruct-AWQ,yes,execution/runner_versions/testbed1.py,16,350,rwe-agent-data,results/testbed1
+testbed1_amlodipine,full-aml,"Test bed 1, amlodipine versus HCTZ",Qwen/Qwen2.5-Coder-14B-Instruct-AWQ,yes,execution/runner_versions/testbed1.py,16,350,rwe-agent-data,results/testbed1
+testbed2_lisinopril,v2-lis,"Test bed 2, lisinopril versus HCTZ",Qwen/Qwen2.5-Coder-14B-Instruct-AWQ,yes,src/agent_runner.py,16,370,rwe-agent-data-v2,results/testbed2
+testbed2_amlodipine,v2-aml,"Test bed 2, amlodipine versus HCTZ",Qwen/Qwen2.5-Coder-14B-Instruct-AWQ,yes,src/agent_runner.py,16,370,rwe-agent-data-v2,results/testbed2

@@ -1,0 +1,114 @@
+clean codes 205 eligible 195 needed 98
+site-packages\sklearn\linear_model\_logistic.py:2071: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+site-packages\sklearn\linear_model\_logistic.py:2102: FutureWarning: 'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratios' and 'Cs' instead. Use l1_ratios=(0,) instead of penalty='l2', l1_ratios=(1,) instead of penalty='l1', l1_ratios set to floats between 0 and 1 instead of penalty='elasticnet', and Cs=(np.inf,) instead of penalty=None.
+  warnings.warn(
+site-packages\sklearn\linear_model\_logistic.py:2129: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+LIS_vs_HCTZ 162573006 1.0 2 232 0
+LIS_vs_HCTZ 108631000119101 1.0 2 180 0
+LIS_vs_HCTZ 1290882004 1.0 3 149 0
+LIS_vs_HCTZ 7200002 1.0 1 115 0
+LIS_vs_HCTZ 94260004 1.0 1 213 0
+LIS_vs_HCTZ 67787004 1.0 5 246 0
+LIS_vs_HCTZ 83664006 1.0 4 148 0
+LIS_vs_HCTZ 183996000 1.0 24 138 0
+LIS_vs_HCTZ 386661006 1.0 32 98 0
+LIS_vs_HCTZ 384709000 1.0 86 153 0
+LIS_vs_HCTZ 16114001 1.0 10 185 0
+LIS_vs_HCTZ 271825005 1.0 9 205 0
+LIS_vs_HCTZ 267060006 1.0 4 91 0
+LIS_vs_HCTZ 86175003 1.0 1 199 0
+LIS_vs_HCTZ 284551006 1.0 24 83 0
+LIS_vs_HCTZ 192127007 1.0 0 260 0
+LIS_vs_HCTZ 770349000 1.0 4 271 0
+LIS_vs_HCTZ 427419006 1.0 1 253 0
+LIS_vs_HCTZ 414564002 1.0 0 157 0
+LIS_vs_HCTZ 241929008 1.0 0 225 0
+LIS_vs_HCTZ 56018004 1.0 7 92 0
+LIS_vs_HCTZ 298382003 1.0 0 203 0
+LIS_vs_HCTZ 65275009 1.0 3 197 0
+LIS_vs_HCTZ 95417003 1.0 1 144 0
+LIS_vs_HCTZ 443165006 1.0 12 104 0
+LIS_vs_HCTZ 609496007 1.5 0 141 41
+LIS_vs_HCTZ 312608009 1.5 107 254 107
+LIS_vs_HCTZ 403192003 1.5 1 164 54
+LIS_vs_HCTZ 444470001 1.5 4 188 58
+LIS_vs_HCTZ 239720000 1.5 5 166 60
+LIS_vs_HCTZ 69896004 1.5 2 231 87
+LIS_vs_HCTZ 84114007 1.5 1 169 67
+LIS_vs_HCTZ 5758002 1.5 0 129 43
+LIS_vs_HCTZ 422587007 2.0 2 117 77
+LIS_vs_HCTZ 876882001 2.0 0 188 130
+LIS_vs_HCTZ 444448004 2.0 3 153 89
+LIS_vs_HCTZ 61977001 2.0 0 97 64
+LIS_vs_HCTZ 39848009 2.0 43 95 95
+LIS_vs_HCTZ 44465007 2.0 62 256 210
+LIS_vs_HCTZ 75498004 2.0 51 167 178
+LIS_vs_HCTZ 152621000119105 2.0 0 159 98
+LIS_vs_HCTZ 254837009 4.0 6 153 330
+LIS_vs_HCTZ 132281000119108 4.0 3 163 289
+LIS_vs_HCTZ 84229001 4.0 11 176 365
+LIS_vs_HCTZ 234466008 4.0 0 76 190
+LIS_vs_HCTZ 66857006 4.0 0 167 319
+LIS_vs_HCTZ 248595008 4.0 10 219 487
+LIS_vs_HCTZ 278598003 4.0 119 200 734
+LIS_vs_HCTZ 239872002 4.0 12 71 196
+site-packages\sklearn\linear_model\_logistic.py:2071: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+site-packages\sklearn\linear_model\_logistic.py:2102: FutureWarning: 'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratios' and 'Cs' instead. Use l1_ratios=(0,) instead of penalty='l2', l1_ratios=(1,) instead of penalty='l1', l1_ratios set to floats between 0 and 1 instead of penalty='elasticnet', and Cs=(np.inf,) instead of penalty=None.
+  warnings.warn(
+site-packages\sklearn\linear_model\_logistic.py:2129: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+AML_vs_HCTZ 47318007 1.0 0 88 0
+AML_vs_HCTZ 287185009 1.0 0 211 0
+AML_vs_HCTZ 363406005 1.0 3 82 0
+AML_vs_HCTZ 76916001 1.0 0 221 0
+AML_vs_HCTZ 94503003 1.0 1 96 0
+AML_vs_HCTZ 36955009 1.0 19 116 0
+AML_vs_HCTZ 68235000 1.0 3 111 0
+AML_vs_HCTZ 45816000 1.0 1 134 0
+AML_vs_HCTZ 283385000 1.0 32 148 0
+AML_vs_HCTZ 57676002 1.0 5 136 0
+AML_vs_HCTZ 203082005 1.0 6 226 0
+AML_vs_HCTZ 197927001 1.0 5 173 0
+AML_vs_HCTZ 283545005 1.0 2 227 0
+AML_vs_HCTZ 6471006 1.0 0 168 0
+AML_vs_HCTZ 62479008 1.0 0 116 0
+AML_vs_HCTZ 278860009 1.0 56 173 0
+AML_vs_HCTZ 40095003 1.0 0 240 0
+AML_vs_HCTZ 427898007 1.0 131 222 0
+AML_vs_HCTZ 93761005 1.0 5 212 0
+AML_vs_HCTZ 156073000 1.0 24 259 0
+AML_vs_HCTZ 263102004 1.0 7 116 0
+AML_vs_HCTZ 90560007 1.0 3 103 0
+AML_vs_HCTZ 446096008 1.0 0 112 0
+AML_vs_HCTZ 79586000 1.0 5 183 0
+AML_vs_HCTZ 840539006 1.0 35 179 0
+AML_vs_HCTZ 283371005 1.5 16 178 57
+AML_vs_HCTZ 36923009 1.5 0 261 75
+AML_vs_HCTZ 43878008 1.5 80 247 85
+AML_vs_HCTZ 91861009 1.5 0 75 22
+AML_vs_HCTZ 86849004 1.5 0 196 52
+AML_vs_HCTZ 92691004 1.5 11 96 27
+AML_vs_HCTZ 428251008 1.5 8 175 56
+AML_vs_HCTZ 706870000 1.5 2 138 21
+AML_vs_HCTZ 58150001 2.0 17 253 114
+AML_vs_HCTZ 109838007 2.0 5 151 77
+AML_vs_HCTZ 19169002 2.0 32 116 67
+AML_vs_HCTZ 26929004 2.0 6 212 149
+AML_vs_HCTZ 62106007 2.0 42 159 130
+AML_vs_HCTZ 409089005 2.0 0 227 115
+AML_vs_HCTZ 398254007 2.0 7 143 77
+AML_vs_HCTZ 47200007 2.0 0 172 73
+AML_vs_HCTZ 24079001 4.0 0 173 277
+AML_vs_HCTZ 307426000 4.0 69 121 319
+AML_vs_HCTZ 126906006 4.0 11 196 313
+AML_vs_HCTZ 47693006 4.0 3 211 375
+AML_vs_HCTZ 235919008 4.0 3 215 319
+AML_vs_HCTZ 230745008 4.0 0 191 330
+AML_vs_HCTZ 267036007 4.0 7 129 219
+AML_vs_HCTZ 125601008 4.0 17 133 216
+site-packages\pandas\core\arrays\numeric.py:165: UserWarning: Warning: converting a masked element to nan.
+  values = np.array(values, copy=copy)
+tasks 740

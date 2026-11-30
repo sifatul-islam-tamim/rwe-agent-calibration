@@ -1,0 +1,782 @@
+{
+ "pairs": [
+  {
+   "id": "LIS_vs_HCTZ",
+   "t": "lisinopril",
+   "c": "hydrochlorothiazide",
+   "indication": "59621000",
+   "washout": 365,
+   "n_t": 5563,
+   "n_c": 3557,
+   "n_qualifying_nc": 23,
+   "outcomes": [
+    {
+     "code": "125605004",
+     "name": "Fracture of bone (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 80,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "18718003",
+     "name": "Gingival disease (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 561,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "278598003",
+     "name": "Leaking dental filling (finding)",
+     "true_rr": 1.0,
+     "events_ref": 119,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "109570002",
+     "name": "Primary dental caries (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 442,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "37320007",
+     "name": "Loss of teeth (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 90,
+     "modules": [
+      "dentures"
+     ]
+    },
+    {
+     "code": "278602001",
+     "name": "Loose dental filling (finding)",
+     "true_rr": 1.0,
+     "events_ref": 129,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "195662009",
+     "name": "Acute viral pharyngitis (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 349,
+     "modules": [
+      "sore_throat"
+     ]
+    },
+    {
+     "code": "72892002",
+     "name": "Normal pregnancy (finding)",
+     "true_rr": 1.0,
+     "events_ref": 140,
+     "modules": [
+      "pregnancy"
+     ]
+    },
+    {
+     "code": "427898007",
+     "name": "Infection of tooth (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 162,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "1149222004",
+     "name": "Overdose (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 54,
+     "modules": [
+      "opioid_addiction",
+      "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+     ]
+    },
+    {
+     "code": "75498004",
+     "name": "Acute bacterial sinusitis (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 51,
+     "modules": [
+      "sinusitis"
+     ]
+    },
+    {
+     "code": "44465007",
+     "name": "Sprain of ankle (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 62,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "278588009",
+     "name": "Fractured dental filling (finding)",
+     "true_rr": 1.0,
+     "events_ref": 126,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "278860009",
+     "name": "Chronic low back pain (finding)",
+     "true_rr": 1.0,
+     "events_ref": 63,
+     "modules": [
+      "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+     ]
+    },
+    {
+     "code": "278558000",
+     "name": "Dental filling lost (finding)",
+     "true_rr": 1.0,
+     "events_ref": 137,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "68496003",
+     "name": "Polyp of colon (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 90,
+     "modules": [
+      "colorectal_cancer"
+     ]
+    },
+    {
+     "code": "307426000",
+     "name": "Acute infective cystitis (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 69,
+     "modules": [
+      "urinary_tract_infections"
+     ]
+    },
+    {
+     "code": "384709000",
+     "name": "Sprain (morphologic abnormality)",
+     "true_rr": 1.0,
+     "events_ref": 86,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "10509002",
+     "name": "Acute bronchitis (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 314,
+     "modules": [
+      "bronchitis"
+     ]
+    },
+    {
+     "code": "444814009",
+     "name": "Viral sinusitis (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 517,
+     "modules": [
+      "sinusitis"
+     ]
+    },
+    {
+     "code": "82423001",
+     "name": "Chronic pain (finding)",
+     "true_rr": 1.0,
+     "events_ref": 79,
+     "modules": [
+      "opioid_addiction",
+      "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+     ]
+    },
+    {
+     "code": "43878008",
+     "name": "Streptococcal sore throat (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 72,
+     "modules": [
+      "sore_throat"
+     ]
+    },
+    {
+     "code": "312608009",
+     "name": "Laceration - injury (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 107,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "99000001",
+     "name": "Gingival disease (disorder)",
+     "true_rr": 1.5,
+     "base_code": "18718003",
+     "n_injected": 164
+    },
+    {
+     "code": "99000002",
+     "name": "Gingival disease (disorder)",
+     "true_rr": 2.0,
+     "base_code": "18718003",
+     "n_injected": 358
+    },
+    {
+     "code": "99000003",
+     "name": "Gingival disease (disorder)",
+     "true_rr": 4.0,
+     "base_code": "18718003",
+     "n_injected": 987
+    },
+    {
+     "code": "99000004",
+     "name": "Viral sinusitis (disorder)",
+     "true_rr": 1.5,
+     "base_code": "444814009",
+     "n_injected": 161
+    },
+    {
+     "code": "99000005",
+     "name": "Viral sinusitis (disorder)",
+     "true_rr": 2.0,
+     "base_code": "444814009",
+     "n_injected": 313
+    },
+    {
+     "code": "99000006",
+     "name": "Viral sinusitis (disorder)",
+     "true_rr": 4.0,
+     "base_code": "444814009",
+     "n_injected": 948
+    },
+    {
+     "code": "99000007",
+     "name": "Primary dental caries (disorder)",
+     "true_rr": 1.5,
+     "base_code": "109570002",
+     "n_injected": 125
+    },
+    {
+     "code": "99000008",
+     "name": "Primary dental caries (disorder)",
+     "true_rr": 2.0,
+     "base_code": "109570002",
+     "n_injected": 252
+    },
+    {
+     "code": "99000009",
+     "name": "Primary dental caries (disorder)",
+     "true_rr": 4.0,
+     "base_code": "109570002",
+     "n_injected": 766
+    },
+    {
+     "code": "99000010",
+     "name": "Acute viral pharyngitis (disorder)",
+     "true_rr": 1.5,
+     "base_code": "195662009",
+     "n_injected": 92
+    },
+    {
+     "code": "99000011",
+     "name": "Acute viral pharyngitis (disorder)",
+     "true_rr": 2.0,
+     "base_code": "195662009",
+     "n_injected": 204
+    },
+    {
+     "code": "99000012",
+     "name": "Acute viral pharyngitis (disorder)",
+     "true_rr": 4.0,
+     "base_code": "195662009",
+     "n_injected": 641
+    },
+    {
+     "code": "99000013",
+     "name": "Acute bronchitis (disorder)",
+     "true_rr": 1.5,
+     "base_code": "10509002",
+     "n_injected": 116
+    },
+    {
+     "code": "99000014",
+     "name": "Acute bronchitis (disorder)",
+     "true_rr": 2.0,
+     "base_code": "10509002",
+     "n_injected": 204
+    },
+    {
+     "code": "99000015",
+     "name": "Acute bronchitis (disorder)",
+     "true_rr": 4.0,
+     "base_code": "10509002",
+     "n_injected": 584
+    },
+    {
+     "code": "99000016",
+     "name": "Infection of tooth (disorder)",
+     "true_rr": 1.5,
+     "base_code": "427898007",
+     "n_injected": 47
+    },
+    {
+     "code": "99000017",
+     "name": "Infection of tooth (disorder)",
+     "true_rr": 2.0,
+     "base_code": "427898007",
+     "n_injected": 100
+    },
+    {
+     "code": "99000018",
+     "name": "Infection of tooth (disorder)",
+     "true_rr": 4.0,
+     "base_code": "427898007",
+     "n_injected": 312
+    },
+    {
+     "code": "99000019",
+     "name": "Normal pregnancy (finding)",
+     "true_rr": 1.5,
+     "base_code": "72892002",
+     "n_injected": 57
+    },
+    {
+     "code": "99000020",
+     "name": "Normal pregnancy (finding)",
+     "true_rr": 2.0,
+     "base_code": "72892002",
+     "n_injected": 78
+    },
+    {
+     "code": "99000021",
+     "name": "Normal pregnancy (finding)",
+     "true_rr": 4.0,
+     "base_code": "72892002",
+     "n_injected": 287
+    },
+    {
+     "code": "99000022",
+     "name": "Dental filling lost (finding)",
+     "true_rr": 1.5,
+     "base_code": "278558000",
+     "n_injected": 32
+    },
+    {
+     "code": "99000023",
+     "name": "Dental filling lost (finding)",
+     "true_rr": 2.0,
+     "base_code": "278558000",
+     "n_injected": 77
+    },
+    {
+     "code": "99000024",
+     "name": "Dental filling lost (finding)",
+     "true_rr": 4.0,
+     "base_code": "278558000",
+     "n_injected": 244
+    }
+   ]
+  },
+  {
+   "id": "AML_vs_HCTZ",
+   "t": "amlodipine",
+   "c": "hydrochlorothiazide",
+   "indication": "59621000",
+   "washout": 365,
+   "n_t": 4124,
+   "n_c": 5046,
+   "n_qualifying_nc": 23,
+   "outcomes": [
+    {
+     "code": "125605004",
+     "name": "Fracture of bone (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 84,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "44465007",
+     "name": "Sprain of ankle (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 68,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "195662009",
+     "name": "Acute viral pharyngitis (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 326,
+     "modules": [
+      "sore_throat"
+     ]
+    },
+    {
+     "code": "278860009",
+     "name": "Chronic low back pain (finding)",
+     "true_rr": 1.0,
+     "events_ref": 56,
+     "modules": [
+      "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+     ]
+    },
+    {
+     "code": "18718003",
+     "name": "Gingival disease (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 538,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "68496003",
+     "name": "Polyp of colon (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 92,
+     "modules": [
+      "colorectal_cancer"
+     ]
+    },
+    {
+     "code": "82423001",
+     "name": "Chronic pain (finding)",
+     "true_rr": 1.0,
+     "events_ref": 71,
+     "modules": [
+      "opioid_addiction",
+      "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+     ]
+    },
+    {
+     "code": "109570002",
+     "name": "Primary dental caries (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 417,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "37320007",
+     "name": "Loss of teeth (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 65,
+     "modules": [
+      "dentures"
+     ]
+    },
+    {
+     "code": "427898007",
+     "name": "Infection of tooth (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 131,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "444814009",
+     "name": "Viral sinusitis (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 520,
+     "modules": [
+      "sinusitis"
+     ]
+    },
+    {
+     "code": "307426000",
+     "name": "Acute infective cystitis (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 69,
+     "modules": [
+      "urinary_tract_infections"
+     ]
+    },
+    {
+     "code": "43878008",
+     "name": "Streptococcal sore throat (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 80,
+     "modules": [
+      "sore_throat"
+     ]
+    },
+    {
+     "code": "72892002",
+     "name": "Normal pregnancy (finding)",
+     "true_rr": 1.0,
+     "events_ref": 136,
+     "modules": [
+      "pregnancy"
+     ]
+    },
+    {
+     "code": "10509002",
+     "name": "Acute bronchitis (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 310,
+     "modules": [
+      "bronchitis"
+     ]
+    },
+    {
+     "code": "278558000",
+     "name": "Dental filling lost (finding)",
+     "true_rr": 1.0,
+     "events_ref": 128,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "278602001",
+     "name": "Loose dental filling (finding)",
+     "true_rr": 1.0,
+     "events_ref": 131,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "110030002",
+     "name": "Concussion injury of brain (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 56,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "312608009",
+     "name": "Laceration - injury (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 123,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "384709000",
+     "name": "Sprain (morphologic abnormality)",
+     "true_rr": 1.0,
+     "events_ref": 89,
+     "modules": [
+      "injuries"
+     ]
+    },
+    {
+     "code": "278598003",
+     "name": "Leaking dental filling (finding)",
+     "true_rr": 1.0,
+     "events_ref": 115,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "1149222004",
+     "name": "Overdose (disorder)",
+     "true_rr": 1.0,
+     "events_ref": 61,
+     "modules": [
+      "opioid_addiction",
+      "prescribing_opioids_for_chronic_pain_and_treatment_of_oud"
+     ]
+    },
+    {
+     "code": "278588009",
+     "name": "Fractured dental filling (finding)",
+     "true_rr": 1.0,
+     "events_ref": 131,
+     "modules": [
+      "dental_and_oral_examination"
+     ]
+    },
+    {
+     "code": "99000025",
+     "name": "Gingival disease (disorder)",
+     "true_rr": 1.5,
+     "base_code": "18718003",
+     "n_injected": 125
+    },
+    {
+     "code": "99000026",
+     "name": "Gingival disease (disorder)",
+     "true_rr": 2.0,
+     "base_code": "18718003",
+     "n_injected": 251
+    },
+    {
+     "code": "99000027",
+     "name": "Gingival disease (disorder)",
+     "true_rr": 4.0,
+     "base_code": "18718003",
+     "n_injected": 710
+    },
+    {
+     "code": "99000028",
+     "name": "Viral sinusitis (disorder)",
+     "true_rr": 1.5,
+     "base_code": "444814009",
+     "n_injected": 117
+    },
+    {
+     "code": "99000029",
+     "name": "Viral sinusitis (disorder)",
+     "true_rr": 2.0,
+     "base_code": "444814009",
+     "n_injected": 212
+    },
+    {
+     "code": "99000030",
+     "name": "Viral sinusitis (disorder)",
+     "true_rr": 4.0,
+     "base_code": "444814009",
+     "n_injected": 716
+    },
+    {
+     "code": "99000031",
+     "name": "Primary dental caries (disorder)",
+     "true_rr": 1.5,
+     "base_code": "109570002",
+     "n_injected": 98
+    },
+    {
+     "code": "99000032",
+     "name": "Primary dental caries (disorder)",
+     "true_rr": 2.0,
+     "base_code": "109570002",
+     "n_injected": 181
+    },
+    {
+     "code": "99000033",
+     "name": "Primary dental caries (disorder)",
+     "true_rr": 4.0,
+     "base_code": "109570002",
+     "n_injected": 593
+    },
+    {
+     "code": "99000034",
+     "name": "Acute viral pharyngitis (disorder)",
+     "true_rr": 1.5,
+     "base_code": "195662009",
+     "n_injected": 75
+    },
+    {
+     "code": "99000035",
+     "name": "Acute viral pharyngitis (disorder)",
+     "true_rr": 2.0,
+     "base_code": "195662009",
+     "n_injected": 142
+    },
+    {
+     "code": "99000036",
+     "name": "Acute viral pharyngitis (disorder)",
+     "true_rr": 4.0,
+     "base_code": "195662009",
+     "n_injected": 462
+    },
+    {
+     "code": "99000037",
+     "name": "Acute bronchitis (disorder)",
+     "true_rr": 1.5,
+     "base_code": "10509002",
+     "n_injected": 64
+    },
+    {
+     "code": "99000038",
+     "name": "Acute bronchitis (disorder)",
+     "true_rr": 2.0,
+     "base_code": "10509002",
+     "n_injected": 160
+    },
+    {
+     "code": "99000039",
+     "name": "Acute bronchitis (disorder)",
+     "true_rr": 4.0,
+     "base_code": "10509002",
+     "n_injected": 424
+    },
+    {
+     "code": "99000040",
+     "name": "Normal pregnancy (finding)",
+     "true_rr": 1.5,
+     "base_code": "72892002",
+     "n_injected": 32
+    },
+    {
+     "code": "99000041",
+     "name": "Normal pregnancy (finding)",
+     "true_rr": 2.0,
+     "base_code": "72892002",
+     "n_injected": 66
+    },
+    {
+     "code": "99000042",
+     "name": "Normal pregnancy (finding)",
+     "true_rr": 4.0,
+     "base_code": "72892002",
+     "n_injected": 190
+    },
+    {
+     "code": "99000043",
+     "name": "Infection of tooth (disorder)",
+     "true_rr": 1.5,
+     "base_code": "427898007",
+     "n_injected": 29
+    },
+    {
+     "code": "99000044",
+     "name": "Infection of tooth (disorder)",
+     "true_rr": 2.0,
+     "base_code": "427898007",
+     "n_injected": 51
+    },
+    {
+     "code": "99000045",
+     "name": "Infection of tooth (disorder)",
+     "true_rr": 4.0,
+     "base_code": "427898007",
+     "n_injected": 133
+    },
+    {
+     "code": "99000046",
+     "name": "Loose dental filling (finding)",
+     "true_rr": 1.5,
+     "base_code": "278602001",
+     "n_injected": 29
+    },
+    {
+     "code": "99000047",
+     "name": "Loose dental filling (finding)",
+     "true_rr": 2.0,
+     "base_code": "278602001",
+     "n_injected": 48
+    },
+    {
+     "code": "99000048",
+     "name": "Loose dental filling (finding)",
+     "true_rr": 4.0,
+     "base_code": "278602001",
+     "n_injected": 185
+    }
+   ]
+  }
+ ]
+}

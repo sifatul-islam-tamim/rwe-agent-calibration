@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Negative-control calibration of estimates from autonomous real-world-evidence agents: code, protocol, agent transcripts and results"
+authors:
+  - family-names: "Tamim"
+    given-names: "Sifatul Islam"
+    orcid: "https://orcid.org/0009-0007-2860-100X"
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/sifatul-islam-tamim/rwe-agent-calibration"
+keywords:
+  - empirical calibration
+  - negative controls
+  - large language model agents
+  - real-world evidence
+  - pharmacoepidemiology
